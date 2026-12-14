@@ -1,0 +1,46 @@
+{
+  "distribution": "Catalyse patched Codex for Windows x64",
+  "distributionVersion": "0.160.0-catalyse.1",
+  "protocolVersion": "0.160.0",
+  "upstream": {
+    "repository": "https://github.com/openai/codex",
+    "tag": "rust-v0.160.0",
+    "commit": "a956835d020762cb2b570053af06f643a11c0ecc",
+    "archiveUrl": "https://github.com/openai/codex/releases/download/rust-v0.160.0/codex-package-x86_64-pc-windows-msvc.tar.gz",
+    "archiveSha256": "7f7fbbc8d6fd4ea2f3b13855ef47ea59663ba7e61fb2e9821df37163b8030891",
+    "binarySha256": "fdda5fa3cf3fb3d000b876720742857676293e4315e4b045fae6f8bd7e866d1d"
+  },
+  "patch": {
+    "file": "service-window-station.patch",
+    "sha256": "906dd0a87fb80a437db0aa26e4a165ab12137bed3f80da46b6a38528df8c75e0",
+    "sourceSha256": {
+      "codex-rs/Cargo.lock": "F0EA6B033508C394980BFC011907947BEFFCB7F7B1A56ADDBFF90196617C14A4",
+      "codex-rs/windows-sandbox-rs/src/desktop.rs": "F39E6158603E50C3CB3E47CD90891FEAFA1903745B02C13FF3756D066B058CE7",
+      "codex-rs/windows-sandbox-rs/src/desktop_tests.rs": "86C0908CF3DABC3AF167D58C7294CA7923F9BE92C6C3B898CF2D20D200F17AFE"
+    },
+    "lockfileNormalization": {
+      "workspacePackages": 159,
+      "externalDependenciesChanged": 0
+    }
+  },
+  "build": {
+    "rust": "1.95.0",
+    "target": "x86_64-pc-windows-msvc",
+    "toolchain": "Visual Studio 2022 C++ Build Tools",
+    "profile": "dev, debug symbols disabled (unoptimized)",
+    "command": "cargo build --locked -p codex-cli --bin codex",
+    "binarySha256": "67b21da7070241cbc9622f95915058a3376b7b05b99373a0ae653181838bde50",
+    "binaryBytes": 346196992
+  },
+  "validation": {
+    "desktopTestsPassed": 6,
+    "desktopTestsFailed": 0,
+    "otherDesktopTestsFilteredOut": 259,
+    "serviceIdentity": "NT SERVICE\\CatalyseServerExecutor",
+    "assertionsPassed": 7,
+    "assertionsFailed": 0,
+    "exitCode": 0,
+    "review": "No blocking code findings; native workflow/delivery evidence coverage incomplete.",
+    "draftPullRequestCreated": true
+  }
+}
