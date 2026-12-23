@@ -1,0 +1,3429 @@
+diff --git a/codex-rs/Cargo.lock b/codex-rs/Cargo.lock
+index 19885ae..baab9c0 100644
+--- a/codex-rs/Cargo.lock
++++ b/codex-rs/Cargo.lock
+@@ -268,7 +268,7 @@ checksum = "2a4385e2e34eb35d6b3efe798b9eb88096925d87726c0798709bf56d9ed84af3"
+ 
+ [[package]]
+ name = "app_test_support"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "base64 0.22.1",
+@@ -1893,7 +1893,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-agent-extension"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "codex-core",
+@@ -1905,7 +1905,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-agent-graph-store"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-protocol",
+  "codex-state",
+@@ -1920,7 +1920,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-agent-identity"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "base64 0.22.1",
+@@ -1940,7 +1940,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-agent-message-board-client"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "chrono",
+@@ -1960,7 +1960,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-agent-message-board-extension"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "base64 0.22.1",
+  "caseless",
+@@ -1983,7 +1983,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-agent-roles"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-config",
+  "codex-file-system",
+@@ -1996,7 +1996,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-analytics"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-app-server-protocol",
+  "codex-git-utils",
+@@ -2018,7 +2018,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-ansi-escape"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "ansi-to-tui",
+  "ratatui",
+@@ -2027,7 +2027,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-api"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "assert_matches",
+@@ -2065,7 +2065,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-app-server"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "app_test_support",
+@@ -2177,7 +2177,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-app-server-client"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-app-server",
+  "codex-app-server-protocol",
+@@ -2204,7 +2204,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-app-server-daemon"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "blake3",
+@@ -2229,7 +2229,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-app-server-protocol"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "codex-app-server-protocol-noop-macros",
+@@ -2263,11 +2263,11 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-app-server-protocol-noop-macros"
+-version = "0.0.0"
++version = "0.160.0"
+ 
+ [[package]]
+ name = "codex-app-server-test-client"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "clap",
+@@ -2289,7 +2289,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-app-server-transport"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "axum",
+  "base64 0.22.1",
+@@ -2331,7 +2331,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-apply-patch"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "assert_cmd",
+@@ -2351,7 +2351,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-arg0"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "codex-apply-patch",
+@@ -2374,7 +2374,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-async-utils"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "pretty_assertions",
+  "rand 0.9.3",
+@@ -2384,7 +2384,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-attachment-store"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "pretty_assertions",
+  "serde",
+@@ -2394,7 +2394,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-aws-auth"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "aws-config",
+  "aws-credential-types",
+@@ -2420,7 +2420,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-backend-client"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "codex-api",
+@@ -2440,7 +2440,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-backend-openapi-models"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "serde",
+  "serde_json",
+@@ -2449,7 +2449,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-build-info"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-install-context",
+  "pretty_assertions",
+@@ -2462,7 +2462,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-bwrap"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "cc",
+  "libc",
+@@ -2471,7 +2471,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-chatgpt"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "clap",
+@@ -2493,7 +2493,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-cli"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "app_test_support",
+@@ -2594,7 +2594,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-client"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-http-client",
+  "eventsource-stream",
+@@ -2608,7 +2608,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-cloud-config"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "base64 0.22.1",
+  "chrono",
+@@ -2634,7 +2634,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-cloud-tasks"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "chrono",
+@@ -2667,7 +2667,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-cloud-tasks-client"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "chrono",
+@@ -2682,7 +2682,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-cloud-tasks-mock-client"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "chrono",
+  "codex-cloud-tasks-client",
+@@ -2691,7 +2691,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-code-mode"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-code-mode-protocol",
+  "codex-http-client",
+@@ -2714,7 +2714,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-code-mode-host"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "axum",
+@@ -2743,7 +2743,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-code-mode-protocol"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-protocol",
+  "glob",
+@@ -2761,7 +2761,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-code-mode-runtime"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "base64 0.22.1",
+  "codex-code-mode-protocol",
+@@ -2779,11 +2779,11 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-collaboration-mode-templates"
+-version = "0.0.0"
++version = "0.160.0"
+ 
+ [[package]]
+ name = "codex-config"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "base64 0.22.1",
+@@ -2833,7 +2833,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-config-schema"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "clap",
+@@ -2842,7 +2842,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-connectors"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "arc-swap",
+@@ -2864,7 +2864,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-connectors-extension"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-connectors",
+  "codex-core-plugins",
+@@ -2878,7 +2878,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-context-fragments"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-protocol",
+  "codex-utils-string",
+@@ -2888,7 +2888,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-core"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "arc-swap",
+@@ -3026,7 +3026,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-core-api"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-analytics",
+  "codex-app-server-protocol",
+@@ -3049,7 +3049,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-core-plugin-common"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-utils-absolute-path",
+  "semver",
+@@ -3060,7 +3060,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-core-plugins"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "chrono",
+@@ -3116,7 +3116,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-diagnostics"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "libc",
+  "pretty_assertions",
+@@ -3124,7 +3124,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-exec"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "assert_cmd",
+@@ -3176,7 +3176,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-exec-server"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "arc-swap",
+@@ -3244,7 +3244,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-exec-server-protocol"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "base64 0.22.1",
+  "codex-file-system",
+@@ -3260,7 +3260,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-exec-server-test-support"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "codex-exec-server",
+@@ -3275,7 +3275,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-execpolicy"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "clap",
+@@ -3293,7 +3293,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-experimental-api-macros"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "proc-macro2",
+  "quote",
+@@ -3302,7 +3302,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-extension-api"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-api",
+  "codex-config",
+@@ -3324,7 +3324,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-extension-items"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-utils-absolute-path",
+  "pretty_assertions",
+@@ -3336,7 +3336,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-external-agent-migration"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "chrono",
+  "codex-analytics",
+@@ -3366,7 +3366,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-features"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-network-proxy",
+  "codex-protocol",
+@@ -3379,7 +3379,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-feedback"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "bytes",
+@@ -3404,7 +3404,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-file-search"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "clap",
+@@ -3420,7 +3420,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-file-system"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "bytes",
+  "codex-protocol",
+@@ -3432,7 +3432,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-file-watcher"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "notify",
+  "pretty_assertions",
+@@ -3443,7 +3443,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-git-attribution"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-backend-client",
+  "codex-extension-api",
+@@ -3456,7 +3456,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-git-utils"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "chrono",
+@@ -3483,7 +3483,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-goal-extension"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "chrono",
+@@ -3508,7 +3508,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-guardian-context"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-context-fragments",
+  "codex-history",
+@@ -3519,7 +3519,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-guardian-reviewer"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "codex-analytics",
+@@ -3544,7 +3544,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-guardian-v2"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "codex-analytics",
+@@ -3580,7 +3580,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-history"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "codex-protocol",
+@@ -3592,7 +3592,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-history-notes-extension"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-analytics",
+  "codex-client",
+@@ -3617,7 +3617,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-home"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-extension-api",
+  "codex-utils-absolute-path",
+@@ -3629,7 +3629,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-hooks"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "async-channel",
+@@ -3657,7 +3657,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-http-client"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "bytes",
+  "codex-utils-cargo-bin",
+@@ -3693,7 +3693,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-image-generation-extension"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "base64 0.22.1",
+  "codex-api",
+@@ -3721,7 +3721,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-install-context"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-utils-absolute-path",
+  "codex-utils-home-dir",
+@@ -3734,7 +3734,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-keyring-store"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "keyring",
+  "pretty_assertions",
+@@ -3745,7 +3745,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-linux-sandbox"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "clap",
+  "codex-core",
+@@ -3773,7 +3773,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-lmstudio"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-core",
+  "codex-http-client",
+@@ -3787,7 +3787,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-login"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "base64 0.22.1",
+@@ -3831,7 +3831,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-mcp"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "arc-swap",
+@@ -3871,7 +3871,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-mcp-extension"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "axum",
+@@ -3904,7 +3904,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-memories-extension"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-core",
+  "codex-extension-api",
+@@ -3926,7 +3926,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-memories-read"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-protocol",
+  "codex-shell-command",
+@@ -3936,7 +3936,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-memories-write"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "chrono",
+@@ -3973,7 +3973,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-mermaid"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "insta",
+  "pretty_assertions",
+@@ -3982,7 +3982,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-message-history"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-config",
+  "memchr",
+@@ -3996,7 +3996,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-model-provider"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "base64 0.22.1",
+  "chrono",
+@@ -4029,7 +4029,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-model-provider-info"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-client",
+  "codex-protocol",
+@@ -4047,7 +4047,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-models-manager"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "chrono",
+  "codex-http-client",
+@@ -4066,7 +4066,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-mxc-sandbox"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "appcontainer_common",
+@@ -4088,7 +4088,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-network-proxy"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "base64 0.22.1",
+@@ -4137,7 +4137,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-ollama"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "assert_matches",
+  "async-stream",
+@@ -4157,7 +4157,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-otel"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "bytes",
+  "chrono",
+@@ -4194,7 +4194,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-otel-trace-websocket"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "axum",
+@@ -4205,7 +4205,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-plugin"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-config",
+  "codex-core-plugin-common",
+@@ -4220,7 +4220,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-process-hardening"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "libc",
+  "pretty_assertions",
+@@ -4228,7 +4228,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-prompts"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "codex-collaboration-mode-templates",
+@@ -4245,7 +4245,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-protocol"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "chardetng",
+@@ -4289,7 +4289,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-queue-extension"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "codex-core",
+@@ -4310,7 +4310,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-realtime-webrtc"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "codex-build-info",
+@@ -4328,7 +4328,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-response-debug-context"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "base64 0.22.1",
+  "codex-api",
+@@ -4339,7 +4339,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-responses-api-proxy"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "clap",
+@@ -4356,7 +4356,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-rmcp-client"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "axum",
+@@ -4405,7 +4405,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-rollout"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "chrono",
+@@ -4433,7 +4433,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-rollout-trace"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "codex-code-mode",
+@@ -4449,7 +4449,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-sandboxing"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "codex-mxc-sandbox",
+@@ -4476,7 +4476,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-secrets"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "age",
+  "anyhow",
+@@ -4497,7 +4497,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-shell-command"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "base64 0.22.1",
+@@ -4520,7 +4520,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-shell-escalation"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "clap",
+@@ -4540,7 +4540,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-skills"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-protocol",
+  "codex-shell-command",
+@@ -4557,7 +4557,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-skills-extension"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "assert_matches",
+  "blake3",
+@@ -4594,7 +4594,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-state"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "chrono",
+@@ -4620,7 +4620,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-stdio-to-uds"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "codex-uds",
+@@ -4632,7 +4632,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-tcp-tunnel"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "bytes",
+@@ -4653,7 +4653,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-terminal-detection"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "pretty_assertions",
+  "tracing",
+@@ -4661,7 +4661,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-test-binary-support"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-arg0",
+  "tempfile",
+@@ -4669,7 +4669,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-thread-manager-sample"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "clap",
+@@ -4680,7 +4680,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-thread-store"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "chrono",
+  "codex-app-server-protocol",
+@@ -4711,7 +4711,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-tools"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "bitflags 2.13.1",
+  "codex-code-mode",
+@@ -4737,7 +4737,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-tui"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "app_test_support",
+@@ -4863,7 +4863,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-uds"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "async-io",
+  "libc",
+@@ -4877,7 +4877,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-user-verification"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "base64 0.22.1",
+  "core-foundation 0.10.1",
+@@ -4897,7 +4897,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-utils-absolute-path"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "dirs",
+  "dunce",
+@@ -4911,14 +4911,14 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-utils-approval-presets"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-protocol",
+ ]
+ 
+ [[package]]
+ name = "codex-utils-audio"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "base64 0.22.1",
+  "codex-protocol",
+@@ -4932,7 +4932,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-utils-cache"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "lru",
+  "sha1 0.10.6",
+@@ -4941,7 +4941,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-utils-cargo-bin"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "assert_cmd",
+  "runfiles",
+@@ -4950,7 +4950,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-utils-cli"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "clap",
+  "codex-protocol",
+@@ -4962,15 +4962,15 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-utils-elapsed"
+-version = "0.0.0"
++version = "0.160.0"
+ 
+ [[package]]
+ name = "codex-utils-fuzzy-match"
+-version = "0.0.0"
++version = "0.160.0"
+ 
+ [[package]]
+ name = "codex-utils-git-discovery"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-git-utils",
+  "codex-utils-absolute-path",
+@@ -4983,7 +4983,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-utils-home-dir"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-utils-absolute-path",
+  "dirs",
+@@ -4993,7 +4993,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-utils-image"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "base64 0.22.1",
+  "codex-utils-cache",
+@@ -5007,7 +5007,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-utils-json-to-toml"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "pretty_assertions",
+  "serde_json",
+@@ -5016,7 +5016,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-utils-oss"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-core",
+  "codex-lmstudio",
+@@ -5026,7 +5026,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-utils-output-truncation"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-protocol",
+  "codex-utils-string",
+@@ -5035,7 +5035,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-utils-path"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-utils-absolute-path",
+  "dunce",
+@@ -5046,7 +5046,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-utils-path-uri"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "base64 0.22.1",
+  "codex-utils-absolute-path",
+@@ -5062,7 +5062,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-utils-plugins"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-exec-server",
+  "codex-exec-server-protocol",
+@@ -5076,7 +5076,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-utils-process"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "pretty_assertions",
+  "tokio",
+@@ -5084,7 +5084,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-utils-pty"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "ctor 0.6.3",
+@@ -5102,7 +5102,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-utils-readiness"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "assert_matches",
+  "thiserror 2.0.18",
+@@ -5112,7 +5112,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-utils-redacted-string"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "schemars 0.8.22",
+  "serde",
+@@ -5120,14 +5120,14 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-utils-rustls-provider"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "rustls",
+ ]
+ 
+ [[package]]
+ name = "codex-utils-sandbox-summary"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-protocol",
+  "codex-utils-absolute-path",
+@@ -5137,7 +5137,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-utils-sleep-inhibitor"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "core-foundation 0.9.4",
+  "libc",
+@@ -5147,14 +5147,14 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-utils-stream-parser"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "pretty_assertions",
+ ]
+ 
+ [[package]]
+ name = "codex-utils-string"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "pretty_assertions",
+  "regex-lite",
+@@ -5164,14 +5164,14 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-utils-template"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "pretty_assertions",
+ ]
+ 
+ [[package]]
+ name = "codex-v8-poc"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "pretty_assertions",
+  "v8",
+@@ -5179,7 +5179,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-voice-host"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "codex-install-context",
+@@ -5206,7 +5206,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-web-search-extension"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-api",
+  "codex-core",
+@@ -5228,7 +5228,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-websocket-auth"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "base64 0.22.1",
+@@ -5247,7 +5247,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-websocket-client"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-http-client",
+  "codex-utils-rustls-provider",
+@@ -5263,7 +5263,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-windows-sandbox"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "base64 0.22.1",
+@@ -5291,7 +5291,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-windows-sandbox-service"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "codex-cloud-config",
+@@ -5308,7 +5308,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-workload-identity"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "codex-http-client",
+  "pretty_assertions",
+@@ -5323,7 +5323,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "codex-worktree"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "codex-git-utils",
+@@ -5563,7 +5563,7 @@ dependencies = [
+ 
+ [[package]]
+ name = "core_test_support"
+-version = "0.0.0"
++version = "0.160.0"
+ dependencies = [
+  "anyhow",
+  "assert_cmd",
+diff --git a/codex-rs/cli/src/main.rs b/codex-rs/cli/src/main.rs
+index bdd7771..204cca3 100644
+--- a/codex-rs/cli/src/main.rs
++++ b/codex-rs/cli/src/main.rs
+@@ -1659,6 +1659,16 @@ async fn cli_main(
+                 root_config_overrides.clone(),
+             );
+             #[cfg(target_os = "windows")]
++            if sandbox_setup::is_remove_managed_command(&sandbox_cli.command) {
++                reject_remote_mode_for_subcommand(
++                    root_remote.as_deref(),
++                    root_remote_auth_token_env.as_deref(),
++                    "sandbox remove-managed",
++                )?;
++                sandbox_setup::run_remove_managed(&sandbox_cli.command)?;
++                return Ok(());
++            }
++            #[cfg(target_os = "windows")]
+             if let Some(setup_cli) = sandbox_setup::parse_setup_command(&sandbox_cli.command)? {
+                 reject_remote_mode_for_subcommand(
+                     root_remote.as_deref(),
+diff --git a/codex-rs/cli/src/sandbox_setup.rs b/codex-rs/cli/src/sandbox_setup.rs
+index ba89d4c..2eb948b 100644
+--- a/codex-rs/cli/src/sandbox_setup.rs
++++ b/codex-rs/cli/src/sandbox_setup.rs
+@@ -68,6 +68,35 @@ pub(crate) async fn run(
+     }
+ }
+ 
++/// Catalyse: `codex sandbox remove-managed` removes the sandbox of the managed
++/// service named by CODEX_WINDOWS_SANDBOX_OFFLINE_USER and
++/// CODEX_WINDOWS_SANDBOX_USERS_GROUP (its account, profile, group, firewall rules
++/// and WFP filters). Must run elevated.
++pub(crate) fn is_remove_managed_command(sandbox_command: &[String]) -> bool {
++    sandbox_command
++        .first()
++        .is_some_and(|command| command == "remove-managed")
++}
++
++pub(crate) fn run_remove_managed(sandbox_command: &[String]) -> anyhow::Result<()> {
++    if sandbox_command.len() != 1 {
++        anyhow::bail!("`codex sandbox remove-managed` takes no arguments");
++    }
++    let principals = codex_windows_sandbox::SandboxPrincipals::from_env()?;
++    if !principals.managed {
++        anyhow::bail!(
++            "set CODEX_WINDOWS_SANDBOX_OFFLINE_USER and CODEX_WINDOWS_SANDBOX_USERS_GROUP to name the sandbox to remove"
++        );
++    }
++    let mut log = std::io::stdout();
++    codex_windows_sandbox::remove_managed_sandbox(&principals, &mut log)?;
++    println!(
++        "Removed the managed Windows sandbox of {} ({}).",
++        principals.offline_username, principals.users_group
++    );
++    Ok(())
++}
++
+ pub(crate) fn parse_setup_command(
+     sandbox_command: &[String],
+ ) -> anyhow::Result<Option<SandboxSetupCommand>> {
+diff --git a/codex-rs/exec-server/src/fs_sandbox.rs b/codex-rs/exec-server/src/fs_sandbox.rs
+index 89058f3..c389ff0 100644
+--- a/codex-rs/exec-server/src/fs_sandbox.rs
++++ b/codex-rs/exec-server/src/fs_sandbox.rs
+@@ -371,11 +371,19 @@ fn helper_env_key_is_allowed(key: &str) -> bool {
+         || (cfg!(target_os = "macos") && key == "__CF_USER_TEXT_ENCODING")
+         || bazel_bwrap_env_key_is_allowed(key)
+         // MXC needs SystemDrive to resolve platform directories and LOCALAPPDATA
+-        // to create the sandboxed helper process.
++        // to create the sandboxed helper process. The sandbox wrapper reads its
++        // account and group from the last two; without them it would grant file
++        // access to the shared upstream group instead of the managing service's own.
+         || (cfg!(windows)
+-            && ["PATH", "SystemDrive", "LOCALAPPDATA"]
+-                .iter()
+-                .any(|allowed| key.eq_ignore_ascii_case(allowed)))
++            && [
++                "PATH",
++                "SystemDrive",
++                "LOCALAPPDATA",
++                "CODEX_WINDOWS_SANDBOX_OFFLINE_USER",
++                "CODEX_WINDOWS_SANDBOX_USERS_GROUP",
++            ]
++            .iter()
++            .any(|allowed| key.eq_ignore_ascii_case(allowed)))
+ }
+ 
+ #[cfg(debug_assertions)]
+@@ -684,6 +692,26 @@ mod tests {
+         );
+     }
+ 
++    #[cfg(windows)]
++    #[test]
++    fn helper_env_keeps_the_managed_sandbox_principals() {
++        let principals = [
++            ("CODEX_WINDOWS_SANDBOX_OFFLINE_USER", "CatalyseSbx2"),
++            ("CODEX_WINDOWS_SANDBOX_USERS_GROUP", "CatalyseSbxUsers2"),
++        ];
++        let env = helper_env_from_vars(
++            principals
++                .iter()
++                .chain(&[("OPENAI_API_KEY", "secret")])
++                .map(|(key, value)| (OsString::from(key), OsString::from(value))),
++        );
++
++        assert_eq!(
++            env,
++            HashMap::from(principals.map(|(key, value)| (key.to_string(), value.to_string())))
++        );
++    }
++
+     #[cfg(target_os = "macos")]
+     #[test]
+     fn helper_env_preserves_corefoundation_text_encoding() {
+diff --git a/codex-rs/windows-sandbox-rs/src/desktop.rs b/codex-rs/windows-sandbox-rs/src/desktop.rs
+index cfd50fa..1790640 100644
+--- a/codex-rs/windows-sandbox-rs/src/desktop.rs
++++ b/codex-rs/windows-sandbox-rs/src/desktop.rs
+@@ -61,7 +61,10 @@ use windows_sys::Win32::System::StationsAndDesktops::DESKTOP_SWITCHDESKTOP;
+ use windows_sys::Win32::System::StationsAndDesktops::DESKTOP_WRITE_DAC;
+ use windows_sys::Win32::System::StationsAndDesktops::DESKTOP_WRITE_OWNER;
+ use windows_sys::Win32::System::StationsAndDesktops::DESKTOP_WRITEOBJECTS;
++use windows_sys::Win32::System::StationsAndDesktops::GetProcessWindowStation;
++use windows_sys::Win32::System::StationsAndDesktops::GetUserObjectInformationW;
+ use windows_sys::Win32::System::StationsAndDesktops::OpenDesktopW;
++use windows_sys::Win32::System::StationsAndDesktops::UOI_NAME;
+ 
+ const PRIVATE_DESKTOP_PREFIX: &str = "CodexSandboxDesktop-";
+ 
+@@ -82,6 +85,49 @@ const DESKTOP_ALL_ACCESS: u32 = DESKTOP_READOBJECTS
+ const DESKTOP_PARTICIPANT_ACCESS: u32 =
+     DESKTOP_ALL_ACCESS & !(DESKTOP_WRITE_DAC | DESKTOP_WRITE_OWNER | DESKTOP_DELETE);
+ 
++// CreateDesktopW and OpenDesktopW use the calling process's current station.
++// Keep the child on that same station, including noninteractive service stations.
++fn startup_desktop_name(desktop_name: &str) -> Result<Vec<u16>> {
++    let station = unsafe { GetProcessWindowStation() };
++    if station == 0 {
++        anyhow::bail!("GetProcessWindowStation failed: {}", unsafe {
++            GetLastError()
++        });
++    }
++    let mut buffer = [0u16; 256];
++    let mut needed = 0u32;
++    if unsafe {
++        GetUserObjectInformationW(
++            station,
++            UOI_NAME,
++            buffer.as_mut_ptr().cast(),
++            std::mem::size_of_val(&buffer) as u32,
++            &mut needed,
++        )
++    } == 0
++    {
++        anyhow::bail!("GetUserObjectInformationW failed: {}", unsafe {
++            GetLastError()
++        });
++    }
++    if needed < 2 || needed % 2 != 0 || needed as usize > std::mem::size_of_val(&buffer) {
++        anyhow::bail!("invalid window station name length");
++    }
++    let characters = needed as usize / 2;
++    let name = &buffer[..characters - 1];
++    if buffer[characters - 1] != 0 || name.is_empty() || name.contains(&0) {
++        anyhow::bail!("invalid window station name");
++    }
++    let station_name = String::from_utf16(name)?;
++    if station_name
++        .chars()
++        .any(|value| value == '\\' || value.is_control())
++    {
++        anyhow::bail!("invalid window station name");
++    }
++    Ok(to_wide(format!("{station_name}\\{desktop_name}")))
++}
++
+ static SHARED_PRIVATE_DESKTOPS: OnceLock<Mutex<HashMap<(String, DesktopPolicy), PrivateDesktop>>> =
+     OnceLock::new();
+ 
+@@ -214,7 +260,7 @@ impl LaunchDesktop {
+ 
+     pub fn prepare(logs_base_dir: Option<&Path>) -> Result<Self> {
+         let private_desktop = PrivateDesktop::create(logs_base_dir)?;
+-        let startup_name = to_wide(format!("Winsta0\\{}", private_desktop.name));
++        let startup_name = startup_desktop_name(&private_desktop.name)?;
+         Ok(Self {
+             _private_desktop: private_desktop,
+             startup_name,
+@@ -233,6 +279,7 @@ impl LaunchDesktop {
+         {
+             anyhow::bail!("invalid private desktop name");
+         }
++        let startup_name = startup_desktop_name(name)?;
+         let name_wide = to_wide(name);
+         let handle = unsafe {
+             OpenDesktopW(
+@@ -250,7 +297,7 @@ impl LaunchDesktop {
+                 handle,
+                 name: name.to_owned(),
+             },
+-            startup_name: to_wide(format!("Winsta0\\{name}")),
++            startup_name,
+         })
+     }
+ 
+diff --git a/codex-rs/windows-sandbox-rs/src/desktop_tests.rs b/codex-rs/windows-sandbox-rs/src/desktop_tests.rs
+index abe6f80..4c3ab20 100644
+--- a/codex-rs/windows-sandbox-rs/src/desktop_tests.rs
++++ b/codex-rs/windows-sandbox-rs/src/desktop_tests.rs
+@@ -24,6 +24,99 @@ use windows_sys::Win32::NetworkManagement::NetManagement::DNLEN;
+ use windows_sys::Win32::NetworkManagement::NetManagement::UNLEN;
+ use windows_sys::Win32::Security::Authentication::Identity::GetUserNameExW;
+ use windows_sys::Win32::Security::Authentication::Identity::NameSamCompatible;
++use windows_sys::Win32::System::StationsAndDesktops::CloseWindowStation;
++use windows_sys::Win32::System::StationsAndDesktops::CreateWindowStationW;
++use windows_sys::Win32::System::StationsAndDesktops::GetProcessWindowStation;
++use windows_sys::Win32::System::StationsAndDesktops::GetUserObjectInformationW;
++use windows_sys::Win32::System::StationsAndDesktops::SetProcessWindowStation;
++use windows_sys::Win32::System::StationsAndDesktops::UOI_NAME;
++use windows_sys::Win32::UI::WindowsAndMessaging::WINSTA_CREATEDESKTOP;
++use windows_sys::Win32::UI::WindowsAndMessaging::WINSTA_ENUMDESKTOPS;
++use windows_sys::Win32::UI::WindowsAndMessaging::WINSTA_READATTRIBUTES;
++
++#[test]
++fn private_desktop_uses_service_window_station() -> Result<()> {
++    const MARKER: &str = "CODEX_TEST_SERVICE_WINDOW_STATION";
++    if std::env::var_os(MARKER).as_deref() != Some(std::ffi::OsStr::new("1")) {
++        // Window-station attachment is process-wide. Isolate it from parallel tests.
++        let output = std::process::Command::new(std::env::current_exe()?)
++            .args([
++                "--exact",
++                "desktop::tests::private_desktop_uses_service_window_station",
++                "--nocapture",
++            ])
++            .env(MARKER, "1")
++            .output()?;
++        assert!(
++            output.status.success(),
++            "{}",
++            String::from_utf8_lossy(&output.stderr)
++        );
++        assert!(String::from_utf8_lossy(&output.stdout).contains("SERVICE_STATION_PROBE_PASSED"));
++        return Ok(());
++    }
++
++    struct StationGuard {
++        previous: isize,
++        owned: isize,
++    }
++    impl Drop for StationGuard {
++        fn drop(&mut self) {
++            unsafe {
++                SetProcessWindowStation(self.previous);
++                CloseWindowStation(self.owned);
++            }
++        }
++    }
++    let previous = unsafe { GetProcessWindowStation() };
++    assert_ne!(previous, 0);
++    let owned = unsafe {
++        CreateWindowStationW(
++            // An unnamed station uses this logon session and works without administrator rights.
++            std::ptr::null(),
++            /*dwflags*/ 0,
++            (WINSTA_CREATEDESKTOP | WINSTA_ENUMDESKTOPS | WINSTA_READATTRIBUTES) as u32,
++            std::ptr::null(),
++        )
++    };
++    anyhow::ensure!(
++        owned != 0,
++        "CreateWindowStationW failed: {}",
++        std::io::Error::last_os_error()
++    );
++    let station = StationGuard { previous, owned };
++    let mut station_name = [0u16; 256];
++    let mut needed = 0;
++    anyhow::ensure!(
++        unsafe {
++            GetUserObjectInformationW(
++                owned,
++                UOI_NAME,
++                station_name.as_mut_ptr().cast(),
++                std::mem::size_of_val(&station_name) as u32,
++                &mut needed,
++            )
++        } != 0,
++        "GetUserObjectInformationW failed: {}",
++        std::io::Error::last_os_error()
++    );
++    let station_name = String::from_utf16(&station_name[..needed as usize / 2 - 1])?;
++    assert!(!station_name.eq_ignore_ascii_case("Winsta0"));
++    assert_ne!(unsafe { SetProcessWindowStation(owned) }, 0);
++    let desktop = LaunchDesktop::prepare(/*logs_base_dir*/ None)?;
++    let name = desktop._private_desktop.name.clone();
++    let reopened = LaunchDesktop::open_private(&name)?;
++    let expected = crate::winutil::to_wide(format!("{station_name}\\{name}"));
++    assert_eq!(
++        (desktop.startup_name.clone(), reopened.startup_name.clone()),
++        (expected.clone(), expected),
++    );
++    drop(reopened);
++    drop(desktop);
++    drop(station);
++    println!("SERVICE_STATION_PROBE_PASSED");
++    Ok(())
++}
+ 
+ #[test]
+ fn private_desktop_rejects_interactive_and_injected_names() {
+diff --git a/codex-rs/windows-sandbox-rs/src/identity.rs b/codex-rs/windows-sandbox-rs/src/identity.rs
+index 1472249..a1920e6 100644
+--- a/codex-rs/windows-sandbox-rs/src/identity.rs
++++ b/codex-rs/windows-sandbox-rs/src/identity.rs
+@@ -5,8 +5,6 @@ use crate::WindowsSandboxProxyListeners;
+ use crate::dpapi;
+ use crate::logging::debug_log;
+ use crate::resolved_permissions::ResolvedWindowsSandboxPermissions;
+-use crate::setup::OFFLINE_USERNAME;
+-use crate::setup::ONLINE_USERNAME;
+ use crate::setup::OfflineProxySettings;
+ use crate::setup::SandboxNetworkIdentity;
+ use crate::setup::SandboxSetupRequest;
+@@ -203,7 +201,9 @@ pub fn logon_existing_sandbox_account(
+     ensure!(users.version_matches(), "sandbox accounts are incompatible");
+     let record = match account {
+         SandboxRuntimeAccount::Offline => users.offline,
+-        SandboxRuntimeAccount::Online => users.online,
++        SandboxRuntimeAccount::Online => users
++            .online
++            .ok_or_else(|| anyhow!("this sandbox setup has no unrestricted-network account"))?,
+     };
+     ensure!(
+         record.username.eq_ignore_ascii_case(account.username()),
+@@ -254,7 +254,13 @@ fn select_identity(
+     };
+     let chosen = match network_identity {
+         SandboxNetworkIdentity::Offline => users.offline,
+-        SandboxNetworkIdentity::Online => users.online,
++        // A managed setup has no unrestricted-network account: network access is
++        // available only through the managed proxy, which runs as the offline account.
++        SandboxNetworkIdentity::Online => users.online.ok_or_else(|| {
++            anyhow!(
++                "unrestricted network access is not available in this sandbox; use the managed network proxy"
++            )
++        })?,
+     };
+     let password = decode_password(&chosen)?;
+     Ok(Some(SandboxIdentity {
+@@ -370,11 +376,26 @@ fn require_sandbox_account_with_setup(
+         }
+     };
+ 
++    let principals = crate::principals::SandboxPrincipals::from_env()?;
++    if principals.managed {
++        // The setup belongs to the managing service's own account: a binding copied
++        // from another service must not run commands as that service's account.
++        if let Some(selected) = &identity
++            && !selected.username.eq_ignore_ascii_case(&principals.offline_username)
++        {
++            return Err(anyhow!(
++                "the sandbox setup belongs to {}, not to this service's account {}",
++                selected.username,
++                principals.offline_username
++            ));
++        }
++    }
+     if identity.is_some() {
+         // Cleanup may also have removed the group, so repair missing or disabled accounts before ACL
+         // refresh can fail. Expired passwords also require full setup, since an ACL refresh
+         // cannot rotate the account passwords and update the stored DPAPI credentials.
+-        for username in [OFFLINE_USERNAME, ONLINE_USERNAME] {
++        for username in principals.accounts() {
++            let username = username.as_str();
+             let needs_repair = match read_local_user_flags(username) {
+                 Ok(Some(flags)) => flags & (UF_ACCOUNTDISABLE | UF_PASSWORD_EXPIRED) != 0,
+                 Ok(None) => true,
+@@ -382,6 +403,12 @@ fn require_sandbox_account_with_setup(
+             };
+             if needs_repair {
+                 let reason = "sandbox account is missing, disabled, or password expired";
++                if principals.managed {
++                    // The managing service owns provisioning; never touch its records.
++                    return Err(anyhow!(
++                        "{reason}: {username}; the managing service must provision the sandbox again"
++                    ));
++                }
+                 // Older services trust these credentials as proof of completed setup.
+                 remove_sandbox_users_file(codex_home, reason)?;
+                 setup_reason = Some(reason.to_string());
+@@ -391,6 +418,14 @@ fn require_sandbox_account_with_setup(
+         }
+     }
+ 
++    if identity.is_none() && principals.managed {
++        // Provisioning would rotate the account password that the managing service
++        // stored for this account (and needs elevation). Fail closed instead.
++        return Err(anyhow!(
++            "the managed Windows sandbox setup is missing or out of date ({}); the managing service must provision it again",
++            setup_reason.as_deref().unwrap_or("unknown reason")
++        ));
++    }
+     if identity.is_none() {
+         if let Some(reason) = &setup_reason {
+             crate::logging::log_note(
+@@ -410,8 +445,8 @@ fn require_sandbox_account_with_setup(
+             },
+             &desired_offline_proxy_settings,
+         )?;
+-        for username in [OFFLINE_USERNAME, ONLINE_USERNAME] {
+-            if let Ok(Some(flags)) = read_local_user_flags(username) {
++        for username in principals.accounts() {
++            if let Ok(Some(flags)) = read_local_user_flags(&username) {
+                 anyhow::ensure!(
+                     flags & UF_PASSWORD_EXPIRED == 0,
+                     "Windows sandbox account password is still expired after setup"
+diff --git a/codex-rs/windows-sandbox-rs/src/identity_integration_tests.rs b/codex-rs/windows-sandbox-rs/src/identity_integration_tests.rs
+index 9e9bfe4..eb78e20 100644
+--- a/codex-rs/windows-sandbox-rs/src/identity_integration_tests.rs
++++ b/codex-rs/windows-sandbox-rs/src/identity_integration_tests.rs
+@@ -91,10 +91,10 @@ fn credential_setup_repairs_expired_accounts_once_and_reloads_credentials() -> R
+                 username: OFFLINE_USERNAME.into(),
+                 password: BASE64.encode(crate::dpapi::protect(b"old-test-password")?),
+             },
+-            online: SandboxUserRecord {
++            online: Some(SandboxUserRecord {
+                 username: ONLINE_USERNAME.into(),
+                 password: BASE64.encode(crate::dpapi::protect(b"old-test-password")?),
+-            },
++            }),
+         };
+         for (path, bytes) in [
+             (setup_marker_path(home.path()), serde_json::to_vec(&marker)?),
+@@ -120,7 +120,9 @@ fn credential_setup_repairs_expired_accounts_once_and_reloads_credentials() -> R
+                 setups.set(setups.get() + 1);
+                 users.offline.password =
+                     BASE64.encode(crate::dpapi::protect(b"new-test-password")?);
+-                users.online.password = users.offline.password.clone();
++                if let Some(online) = users.online.as_mut() {
++                    online.password = users.offline.password.clone();
++                }
+                 fs::write(sandbox_users_path(home.path()), serde_json::to_vec(&users)?)?;
+                 Ok(())
+             },
+@@ -193,10 +195,10 @@ fn credential_setup_reconciles_policy_and_repairs_accounts() -> Result<()> {
+         let users = SandboxUsersFile {
+             version: SETUP_VERSION,
+             offline: user.clone(),
+-            online: SandboxUserRecord {
++            online: Some(SandboxUserRecord {
+                 username: marker.online_username.clone(),
+                 ..user
+-            },
++            }),
+         };
+         let marker_bytes = serde_json::to_vec(&marker)?;
+         for (path, bytes) in [
+diff --git a/codex-rs/windows-sandbox-rs/src/lib.rs b/codex-rs/windows-sandbox-rs/src/lib.rs
+index 26c40ec..510d21f 100644
+--- a/codex-rs/windows-sandbox-rs/src/lib.rs
++++ b/codex-rs/windows-sandbox-rs/src/lib.rs
+@@ -100,6 +100,8 @@ mod package_identity;
+ #[cfg(target_os = "windows")]
+ mod path_normalization;
+ #[cfg(target_os = "windows")]
++pub mod principals;
++#[cfg(target_os = "windows")]
+ mod process;
+ #[cfg(target_os = "windows")]
+ mod provisioning_client;
+@@ -187,6 +189,8 @@ mod setup_provisioning;
+ pub use setup_provisioning::main as setup_helper_main;
+ #[cfg(target_os = "windows")]
+ pub use setup_provisioning::provision_sandbox_in_process;
++#[cfg(target_os = "windows")]
++pub use setup_provisioning::remove_managed_sandbox;
+ 
+ #[cfg(target_os = "windows")]
+ mod spawn_prep;
+@@ -402,6 +406,8 @@ pub use service_identity::windows_sandbox_service_name;
+ #[cfg(target_os = "windows")]
+ pub use service_identity::windows_sandbox_service_pipe_name;
+ #[cfg(target_os = "windows")]
++pub use principals::SandboxPrincipals;
++#[cfg(target_os = "windows")]
+ pub use setup::OFFLINE_USERNAME;
+ #[cfg(target_os = "windows")]
+ pub use setup::ONLINE_USERNAME;
+@@ -491,6 +497,8 @@ pub use uninstall_windows::prepare_packaged_windows_sandbox_cleanup_with_retaine
+ #[cfg(target_os = "windows")]
+ pub use wfp::install_wfp_filters_for_account;
+ #[cfg(target_os = "windows")]
++pub use wfp::remove_wfp_filters_for_account;
++#[cfg(target_os = "windows")]
+ pub use wfp_setup::install_wfp_filters;
+ #[cfg(target_os = "windows")]
+ pub use windows_impl::CaptureResult;
+@@ -507,6 +515,8 @@ pub use winutil::account_name_from_sid;
+ #[cfg(target_os = "windows")]
+ pub use winutil::ensure_sandbox_users_group;
+ #[cfg(target_os = "windows")]
++pub use winutil::ensure_named_sandbox_users_group;
++#[cfg(target_os = "windows")]
+ pub use winutil::local_user_flags;
+ #[cfg(target_os = "windows")]
+ pub use winutil::quote_windows_arg;
+diff --git a/codex-rs/windows-sandbox-rs/src/principals.rs b/codex-rs/windows-sandbox-rs/src/principals.rs
+new file mode 100644
+index 0000000..24eb738
+--- /dev/null
++++ b/codex-rs/windows-sandbox-rs/src/principals.rs
+@@ -0,0 +1,172 @@
++//! Catalyse: names of the local principals that the elevated sandbox uses.
++//!
++//! Upstream Codex uses one machine-wide pair of accounts (CodexSandboxOffline and
++//! CodexSandboxOnline) in the CodexSandboxUsers group. A host that runs several
++//! isolated services needs one account and one group per service: a shared account
++//! has one password, so provisioning a second service rotates the first service's
++//! credentials, and a shared group receives every service's workspace grants.
++//!
++//! A managing service selects its own principals with two environment variables,
++//! set together for both `codex sandbox setup` and the runtime:
++//!
++//! - `CODEX_WINDOWS_SANDBOX_OFFLINE_USER`: the only sandbox account. Network access
++//!   is available exclusively through the managed proxy, which runs commands as
++//!   this account; no unrestricted (Online) account exists.
++//! - `CODEX_WINDOWS_SANDBOX_USERS_GROUP`: the group that receives filesystem grants.
++//!
++//! In this managed mode firewall rules and WFP filters are named per account, so
++//! provisioning one service never replaces another service's network blocks, and the
++//! runtime never re-runs provisioning (which would rotate the account password); a
++//! missing or stale setup fails closed and the managing service re-provisions it.
++//! Without the variables the upstream principals and behaviour are unchanged.
++
++use anyhow::Result;
++use anyhow::bail;
++
++pub const OFFLINE_USER_ENV: &str = "CODEX_WINDOWS_SANDBOX_OFFLINE_USER";
++pub const USERS_GROUP_ENV: &str = "CODEX_WINDOWS_SANDBOX_USERS_GROUP";
++
++#[derive(Debug, Clone, PartialEq, Eq)]
++pub struct SandboxPrincipals {
++    pub offline_username: String,
++    /// None in managed mode: there is no unrestricted-network account.
++    pub online_username: Option<String>,
++    pub users_group: String,
++    pub managed: bool,
++}
++
++impl SandboxPrincipals {
++    pub fn upstream() -> Self {
++        Self {
++            offline_username: crate::setup::OFFLINE_USERNAME.to_string(),
++            online_username: Some(crate::setup::ONLINE_USERNAME.to_string()),
++            users_group: crate::winutil::SANDBOX_USERS_GROUP.to_string(),
++            managed: false,
++        }
++    }
++
++    pub fn managed(offline_username: &str, users_group: &str) -> Result<Self> {
++        validate_name(offline_username, 20, OFFLINE_USER_ENV)?;
++        validate_name(users_group, 64, USERS_GROUP_ENV)?;
++        if is_upstream_name(offline_username) || is_upstream_name(users_group) {
++            bail!("managed sandbox principals must not reuse the upstream Codex names");
++        }
++        if offline_username.eq_ignore_ascii_case(users_group) {
++            bail!("the managed sandbox account and group must have different names");
++        }
++        Ok(Self {
++            offline_username: offline_username.to_string(),
++            online_username: None,
++            users_group: users_group.to_string(),
++            managed: true,
++        })
++    }
++
++    /// Reads the principals from the environment of this process.
++    pub fn from_env() -> Result<Self> {
++        Self::from_values(
++            std::env::var(OFFLINE_USER_ENV).ok(),
++            std::env::var(USERS_GROUP_ENV).ok(),
++        )
++    }
++
++    pub fn from_values(offline: Option<String>, group: Option<String>) -> Result<Self> {
++        match (offline, group) {
++            (None, None) => Ok(Self::upstream()),
++            (Some(offline), Some(group)) => Self::managed(&offline, &group),
++            _ => bail!("{OFFLINE_USER_ENV} and {USERS_GROUP_ENV} must be set together"),
++        }
++    }
++
++    /// The setup payload encodes "no Online account" as an empty name.
++    pub fn online_username_or_empty(&self) -> String {
++        self.online_username.clone().unwrap_or_default()
++    }
++
++    /// Every account that must exist for this setup.
++    pub fn accounts(&self) -> Vec<String> {
++        std::iter::once(self.offline_username.clone())
++            .chain(self.online_username.clone())
++            .collect()
++    }
++}
++
++/// Suffix for per-account firewall rule names and WFP filter keys; empty upstream.
++pub fn rule_suffix(offline_username: &str) -> String {
++    if offline_username.eq_ignore_ascii_case(crate::setup::OFFLINE_USERNAME) {
++        String::new()
++    } else {
++        format!("_{}", offline_username.to_ascii_lowercase())
++    }
++}
++
++fn is_upstream_name(name: &str) -> bool {
++    [
++        crate::setup::OFFLINE_USERNAME,
++        crate::setup::ONLINE_USERNAME,
++        crate::winutil::SANDBOX_USERS_GROUP,
++    ]
++    .iter()
++    .any(|upstream| upstream.eq_ignore_ascii_case(name))
++}
++
++fn validate_name(value: &str, maximum: usize, variable: &str) -> Result<()> {
++    if value.is_empty()
++        || value.len() > maximum
++        || !value
++            .chars()
++            .all(|c| c.is_ascii_alphanumeric() || c == '-' || c == '_')
++        || !value.starts_with(|c: char| c.is_ascii_alphabetic())
++    {
++        bail!("{variable} must be 1-{maximum} ASCII letters, digits, '-' or '_', starting with a letter");
++    }
++    Ok(())
++}
++
++#[cfg(test)]
++mod tests {
++    use super::*;
++
++    #[test]
++    fn absent_variables_keep_upstream_principals() {
++        let principals = SandboxPrincipals::from_values(None, None).unwrap();
++        assert_eq!(principals, SandboxPrincipals::upstream());
++        assert!(!principals.managed);
++        assert_eq!(rule_suffix(&principals.offline_username), "");
++    }
++
++    #[test]
++    fn managed_principals_have_no_online_account() {
++        let principals = SandboxPrincipals::from_values(
++            Some("CatalyseSbx2".to_string()),
++            Some("CatalyseSbxUsers2".to_string()),
++        )
++        .unwrap();
++        assert!(principals.managed);
++        assert_eq!(principals.online_username, None);
++        assert_eq!(principals.accounts(), vec!["CatalyseSbx2".to_string()]);
++        assert_eq!(principals.online_username_or_empty(), "");
++        assert_eq!(rule_suffix("CatalyseSbx2"), "_catalysesbx2");
++    }
++
++    #[test]
++    fn rejects_partial_invalid_or_upstream_names() {
++        assert!(SandboxPrincipals::from_values(Some("CatalyseSbx2".into()), None).is_err());
++        assert!(SandboxPrincipals::from_values(None, Some("CatalyseSbxUsers2".into())).is_err());
++        for (user, group) in [
++            ("", "CatalyseSbxUsers2"),
++            ("Catalyse Sbx2", "CatalyseSbxUsers2"),
++            ("2CatalyseSbx", "CatalyseSbxUsers2"),
++            ("CatalyseSandboxWorker123", "CatalyseSbxUsers2"),
++            ("CodexSandboxOffline", "CatalyseSbxUsers2"),
++            ("CatalyseSbx2", "CodexSandboxUsers"),
++            ("CatalyseSbx2", "catalysesbx2"),
++            ("CatalyseSbx2", "Users;x"),
++        ] {
++            assert!(
++                SandboxPrincipals::from_values(Some(user.into()), Some(group.into())).is_err(),
++                "{user} / {group}"
++            );
++        }
++    }
++}
+diff --git a/codex-rs/windows-sandbox-rs/src/setup.rs b/codex-rs/windows-sandbox-rs/src/setup.rs
+index 484f286..0d53c35 100644
+--- a/codex-rs/windows-sandbox-rs/src/setup.rs
++++ b/codex-rs/windows-sandbox-rs/src/setup.rs
+@@ -49,7 +49,8 @@ use windows_sys::Win32::Security::CheckTokenMembership;
+ use windows_sys::Win32::Security::FreeSid;
+ use windows_sys::Win32::Security::SECURITY_NT_AUTHORITY;
+ 
+-pub const SETUP_VERSION: u32 = 5;
++// Catalyse: 6 adds the WFP loopback filters; an older setup is provisioned again.
++pub const SETUP_VERSION: u32 = 6;
+ pub const OFFLINE_USERNAME: &str = "CodexSandboxOffline";
+ pub const ONLINE_USERNAME: &str = "CodexSandboxOnline";
+ const ERROR_CANCELLED: u32 = 1223;
+@@ -346,10 +347,12 @@ fn run_setup_refresh_inner(
+     let deny_write_paths = build_payload_deny_write_paths(&request, overrides.deny_write_paths);
+     let offline_proxy_settings =
+         offline_proxy_settings_for_request(&request, offline_proxy_settings_override);
++    let principals = crate::principals::SandboxPrincipals::from_env()?;
+     let payload = ElevationPayload {
+         version: SETUP_VERSION,
+-        offline_username: OFFLINE_USERNAME.to_string(),
+-        online_username: ONLINE_USERNAME.to_string(),
++        offline_username: principals.offline_username.clone(),
++        online_username: principals.online_username_or_empty(),
++        users_group: principals.users_group.clone(),
+         codex_home: request.codex_home.to_path_buf(),
+         command_cwd: request.command_cwd.to_path_buf(),
+         read_roots,
+@@ -492,7 +495,9 @@ pub struct SandboxUserRecord {
+ pub struct SandboxUsersFile {
+     pub version: u32,
+     pub offline: SandboxUserRecord,
+-    pub online: SandboxUserRecord,
++    /// Absent in a managed (Catalyse) setup, which has no unrestricted-network account.
++    #[serde(default)]
++    pub online: Option<SandboxUserRecord>,
+ }
+ 
+ impl SandboxUsersFile {
+@@ -702,6 +707,7 @@ struct ElevationPayload {
+     version: u32,
+     offline_username: String,
+     online_username: String,
++    users_group: String,
+     codex_home: PathBuf,
+     command_cwd: PathBuf,
+     read_roots: Vec<PathBuf>,
+@@ -1132,7 +1138,7 @@ fn run_elevated_setup_inner(
+         &request,
+         offline_proxy_settings_override,
+         crate::runtime_ownership::current_setup_user()?,
+-    );
++    )?;
+     let needs_elevation = !is_elevated().map_err(|err| {
+         failure(
+             SetupErrorCode::OrchestratorElevationCheckFailed,
+@@ -1146,13 +1152,15 @@ fn elevated_provisioning_payload(
+     request: &SandboxSetupRequest<'_>,
+     offline_proxy_settings_override: Option<&OfflineProxySettings>,
+     real_user: String,
+-) -> ElevationPayload {
++) -> Result<ElevationPayload> {
+     let offline_proxy_settings =
+         offline_proxy_settings_for_request(request, offline_proxy_settings_override);
+-    ElevationPayload {
++    let principals = crate::principals::SandboxPrincipals::from_env()?;
++    Ok(ElevationPayload {
+         version: SETUP_VERSION,
+-        offline_username: OFFLINE_USERNAME.to_string(),
+-        online_username: ONLINE_USERNAME.to_string(),
++        offline_username: principals.offline_username.clone(),
++        online_username: principals.online_username_or_empty(),
++        users_group: principals.users_group.clone(),
+         codex_home: request.codex_home.to_path_buf(),
+         command_cwd: request.codex_home.to_path_buf(),
+         read_roots: Vec::new(),
+@@ -1166,7 +1174,7 @@ fn elevated_provisioning_payload(
+         mode: SetupMode::InteractiveProvision,
+         runtime: SetupRuntime::Legacy,
+         refresh_only: false,
+-    }
++    })
+ }
+ 
+ pub fn run_elevated_provisioning_setup(
+@@ -1229,10 +1237,12 @@ pub fn run_elevated_provisioning_setup_with_retained_handles(
+             "sandbox provisioning setup must be run from an elevated process",
+         ));
+     }
++    let principals = crate::principals::SandboxPrincipals::from_env()?;
+     let payload = ElevationPayload {
+         version: SETUP_VERSION,
+-        offline_username: OFFLINE_USERNAME.to_string(),
+-        online_username: ONLINE_USERNAME.to_string(),
++        offline_username: principals.offline_username.clone(),
++        online_username: principals.online_username_or_empty(),
++        users_group: principals.users_group.clone(),
+         codex_home: codex_home.to_path_buf(),
+         command_cwd: codex_home.to_path_buf(),
+         read_roots: Vec::new(),
+@@ -1682,7 +1692,8 @@ mod tests {
+             &request,
+             /*offline_proxy_settings_override*/ None,
+             r"DOMAIN\alice".to_string(),
+-        );
++        )
++        .expect("payload");
+ 
+         assert!(matches!(payload.runtime, super::SetupRuntime::Legacy));
+         assert_eq!(payload.real_user, r"DOMAIN\alice");
+diff --git a/codex-rs/windows-sandbox-rs/src/setup_provisioning.rs b/codex-rs/windows-sandbox-rs/src/setup_provisioning.rs
+index f60b1d9..545daeb 100644
+--- a/codex-rs/windows-sandbox-rs/src/setup_provisioning.rs
++++ b/codex-rs/windows-sandbox-rs/src/setup_provisioning.rs
+@@ -3,6 +3,8 @@
+ //! Command-line account provisioning cannot enter the service's admitted Core path.
+ 
+ mod firewall;
++mod managed_removal;
++pub use managed_removal::remove_managed_sandbox;
+ mod service;
+ pub use service::provision_sandbox_in_process;
+ mod read_acl_mutex;
+@@ -108,7 +110,11 @@ use sandbox_users::sid_bytes_to_psid;
+ struct Payload {
+     version: u32,
+     offline_username: String,
++    /// Empty when the managed setup has no unrestricted-network account (Catalyse).
+     online_username: String,
++    /// Empty selects the upstream CodexSandboxUsers group.
++    #[serde(default)]
++    users_group: String,
+     codex_home: PathBuf,
+     command_cwd: PathBuf,
+     read_roots: Vec<PathBuf>,
+@@ -131,6 +137,23 @@ struct Payload {
+     refresh_only: bool,
+ }
+ 
++impl Payload {
++    fn users_group(&self) -> &str {
++        if self.users_group.is_empty() {
++            crate::winutil::SANDBOX_USERS_GROUP
++        } else {
++            &self.users_group
++        }
++    }
++
++    /// The sandbox accounts of this setup: the offline account and, upstream, the online one.
++    fn accounts(&self) -> Vec<&String> {
++        std::iter::once(&self.offline_username)
++            .chain((!self.online_username.is_empty()).then_some(&self.online_username))
++            .collect()
++    }
++}
++
+ #[derive(Debug, Clone, Copy, Deserialize, Serialize, PartialEq, Eq, Default)]
+ #[serde(rename_all = "kebab-case")]
+ enum SetupMode {
+@@ -659,7 +682,7 @@ fn run_read_acl_only(payload: &Payload, log: &mut dyn Write) -> Result<()> {
+         }
+     };
+     log_line(log, "read-acl-only mode: applying read ACLs")?;
+-    let sandbox_group_sid = resolve_sandbox_users_group_sid()?;
++    let sandbox_group_sid = resolve_sandbox_users_group_sid(payload.users_group())?;
+     let sandbox_group_psid = sid_bytes_to_psid(&sandbox_group_sid)?;
+     let mut refresh_errors: Vec<String> = Vec::new();
+     if !payload.read_roots.is_empty() {
+@@ -716,7 +739,7 @@ fn run_read_acl_only(payload: &Payload, log: &mut dyn Write) -> Result<()> {
+ fn provision_sandbox(payload: &Payload, log: &mut dyn Write, sbx_dir: &Path) -> Result<()> {
+     let _setup_lock = acquire_sandbox_setup_lock(INFINITE)?;
+     let mut repairing_disabled_accounts = false;
+-    for username in [&payload.offline_username, &payload.online_username] {
++    for username in payload.accounts() {
+         if local_user_flags(username)?.is_some_and(|flags| flags & UF_ACCOUNTDISABLE != 0) {
+             repairing_disabled_accounts = true;
+         }
+@@ -732,6 +755,7 @@ fn provision_sandbox(payload: &Payload, log: &mut dyn Write, sbx_dir: &Path) ->
+         &payload.codex_home,
+         &payload.offline_username,
+         &payload.online_username,
++        payload.users_group(),
+         new_user_flags,
+         log,
+         payload.mode,
+@@ -745,10 +769,7 @@ fn provision_sandbox(payload: &Payload, log: &mut dyn Write, sbx_dir: &Path) ->
+             format!("provision sandbox users failed: {err}"),
+         )));
+     }
+-    let users = vec![
+-        payload.offline_username.clone(),
+-        payload.online_username.clone(),
+-    ];
++    let users: Vec<String> = payload.accounts().into_iter().cloned().collect();
+     hide_newly_created_users(&users, sbx_dir);
+     let offline_sid = resolve_sid(&payload.offline_username).map_err(|err| {
+         anyhow::Error::new(SetupFailure::new(
+@@ -764,16 +785,27 @@ fn provision_sandbox(payload: &Payload, log: &mut dyn Write, sbx_dir: &Path) ->
+     let wfp_result = install_wfp_filters(
+         &payload.codex_home,
+         &payload.offline_username,
++        (!payload.allow_local_binding).then_some(payload.proxy_ports.as_slice()),
+         payload.otel.as_ref(),
+         |message| {
+             let _ = log_line(log, message);
+         },
+     );
+-    if repairing_disabled_accounts {
++    // Catalyse: in the managed setup the WFP loopback filters are the only block between
++    // the sandbox account and this host's own services (Windows Firewall does not apply
++    // its per-user rules to traffic to the host's addresses), so setup fails without them.
++    if payload.online_username.is_empty() {
++        if let Err(err) = wfp_result {
++            return Err(anyhow::Error::new(SetupFailure::new(
++                SetupErrorCode::HelperFirewallRuleCreateOrAddFailed,
++                format!("install WFP filters failed: {err}"),
++            )));
++        }
++    } else if repairing_disabled_accounts {
+         // Ordinary setup keeps its best-effort WFP behavior. Recovery must not reopen logons
+         // after cleanup removed protections unless restoring those protections succeeded.
+         wfp_result?;
+-        for username in [&payload.offline_username, &payload.online_username] {
++        for username in payload.accounts() {
+             let flags = local_user_flags(username)?.ok_or_else(|| {
+                 anyhow::anyhow!("sandbox user {username} disappeared during repair")
+             })?;
+@@ -789,6 +821,7 @@ fn configure_offline_sandbox_network(
+     log: &mut dyn Write,
+ ) -> Result<()> {
+     let proxy_allowlist_result = firewall::ensure_offline_proxy_allowlist(
++        &payload.offline_username,
+         offline_sid_str,
+         &payload.proxy_ports,
+         payload.allow_local_binding,
+@@ -803,7 +836,7 @@ fn configure_offline_sandbox_network(
+             format!("ensure offline proxy allowlist failed: {err}"),
+         )));
+     }
+-    let firewall_result = firewall::ensure_offline_network_blocks(offline_sid_str, log);
++    let firewall_result = firewall::ensure_offline_network_blocks(&payload.offline_username, offline_sid_str, log);
+     if let Err(err) = firewall_result {
+         if extract_setup_failure(&err).is_some() {
+             return Err(err);
+@@ -891,7 +924,7 @@ fn lock_sandbox_bin_dir(payload: &Payload, sandbox_group_sid: &[u8]) -> Result<(
+ fn run_provision_only(payload: &Payload, log: &mut dyn Write, sbx_dir: &Path) -> Result<()> {
+     provision_sandbox(payload, log, sbx_dir)?;
+ 
+-    let sandbox_group_sid = resolve_sandbox_users_group_sid().map_err(|err| {
++    let sandbox_group_sid = resolve_sandbox_users_group_sid(payload.users_group()).map_err(|err| {
+         anyhow::Error::new(SetupFailure::new(
+             SetupErrorCode::HelperSidResolveFailed,
+             format!("resolve sandbox users group SID failed: {err}"),
+@@ -910,7 +943,7 @@ fn run_setup_full(payload: &Payload, log: &mut dyn Write, sbx_dir: &Path) -> Res
+         provision_sandbox(payload, log, sbx_dir)?;
+     }
+ 
+-    let sandbox_group_sid = resolve_sandbox_users_group_sid().map_err(|err| {
++    let sandbox_group_sid = resolve_sandbox_users_group_sid(payload.users_group()).map_err(|err| {
+         anyhow::Error::new(SetupFailure::new(
+             SetupErrorCode::HelperSidResolveFailed,
+             format!("resolve sandbox users group SID failed: {err}"),
+diff --git a/codex-rs/windows-sandbox-rs/src/setup_provisioning/acl_tests.rs b/codex-rs/windows-sandbox-rs/src/setup_provisioning/acl_tests.rs
+index 3e2120e..294d8e8 100644
+--- a/codex-rs/windows-sandbox-rs/src/setup_provisioning/acl_tests.rs
++++ b/codex-rs/windows-sandbox-rs/src/setup_provisioning/acl_tests.rs
+@@ -80,6 +80,7 @@ fn lock_sandbox_dir_blocks_inherited_write_for_runner_files() {
+             version: SETUP_VERSION,
+             offline_username: String::new(),
+             online_username: String::new(),
++            users_group: String::new(),
+             codex_home: workspace.clone(),
+             command_cwd: workspace.clone(),
+             read_roots: Vec::new(),
+diff --git a/codex-rs/windows-sandbox-rs/src/setup_provisioning/firewall.rs b/codex-rs/windows-sandbox-rs/src/setup_provisioning/firewall.rs
+index 81f4fa5..bf66bb3 100644
+--- a/codex-rs/windows-sandbox-rs/src/setup_provisioning/firewall.rs
++++ b/codex-rs/windows-sandbox-rs/src/setup_provisioning/firewall.rs
+@@ -87,12 +87,62 @@ impl Drop for FirewallComApartment {
+     }
+ }
+ 
++/// Catalyse: each managed sandbox account owns its own rules. Upstream names are fixed,
++/// and each rule authorizes exactly one account, so provisioning a second account under
++/// the same names would silently remove the first account's network blocks.
++pub(crate) struct RuleNames {
++    pub(crate) block: String,
++    pub(crate) block_inbound: String,
++    pub(crate) loopback_tcp: String,
++    pub(crate) loopback_udp: String,
++    pub(crate) proxy_allow: String,
++    block_friendly: String,
++    block_inbound_friendly: String,
++    loopback_tcp_friendly: String,
++    loopback_udp_friendly: String,
++}
++
++impl RuleNames {
++    pub(crate) fn for_account(offline_username: &str) -> Self {
++        let suffix = crate::principals::rule_suffix(offline_username);
++        let label = if suffix.is_empty() {
++            String::new()
++        } else {
++            format!(" [{offline_username}]")
++        };
++        Self {
++            block: format!("{OFFLINE_BLOCK_RULE_NAME}{suffix}"),
++            block_inbound: format!("{OFFLINE_BLOCK_INBOUND_RULE_NAME}{suffix}"),
++            loopback_tcp: format!("{OFFLINE_BLOCK_LOOPBACK_TCP_RULE_NAME}{suffix}"),
++            loopback_udp: format!("{OFFLINE_BLOCK_LOOPBACK_UDP_RULE_NAME}{suffix}"),
++            proxy_allow: format!("{OFFLINE_PROXY_ALLOW_RULE_NAME}{suffix}"),
++            block_friendly: format!("{OFFLINE_BLOCK_RULE_FRIENDLY}{label}"),
++            block_inbound_friendly: format!("{OFFLINE_BLOCK_INBOUND_RULE_FRIENDLY}{label}"),
++            loopback_tcp_friendly: format!("{OFFLINE_BLOCK_LOOPBACK_TCP_RULE_FRIENDLY}{label}"),
++            loopback_udp_friendly: format!("{OFFLINE_BLOCK_LOOPBACK_UDP_RULE_FRIENDLY}{label}"),
++        }
++    }
++
++    /// Every rule this account may own, for removal.
++    pub(crate) fn all(&self) -> [&str; 5] {
++        [
++            &self.block,
++            &self.block_inbound,
++            &self.loopback_tcp,
++            &self.loopback_udp,
++            &self.proxy_allow,
++        ]
++    }
++}
++
+ pub fn ensure_offline_proxy_allowlist(
++    offline_username: &str,
+     offline_sid: &str,
+     proxy_ports: &[u16],
+     allow_local_binding: bool,
+     log: &mut dyn Write,
+ ) -> Result<()> {
++    let names = RuleNames::for_account(offline_username);
+     let local_user_spec = format!("O:LSD:(A;;CC;;;{offline_sid})");
+ 
+     let _apartment = FirewallComApartment::initialize()?;
+@@ -117,17 +167,17 @@ pub fn ensure_offline_proxy_allowlist(
+             if allow_local_binding {
+                 // Remove the legacy overlapping allow rule before returning to the local-binding
+                 // mode so stale proxy exceptions do not linger.
+-                remove_rule_if_present(&rules, OFFLINE_PROXY_ALLOW_RULE_NAME, log)?;
+-                remove_rule_if_present(&rules, OFFLINE_BLOCK_LOOPBACK_UDP_RULE_NAME, log)?;
+-                remove_rule_if_present(&rules, OFFLINE_BLOCK_LOOPBACK_TCP_RULE_NAME, log)?;
++                remove_rule_if_present(&rules, &names.proxy_allow, log)?;
++                remove_rule_if_present(&rules, &names.loopback_udp, log)?;
++                remove_rule_if_present(&rules, &names.loopback_tcp, log)?;
+                 return Ok(());
+             }
+ 
+             ensure_block_rule(
+                 &rules,
+                 &BlockRuleSpec {
+-                    internal_name: OFFLINE_BLOCK_LOOPBACK_UDP_RULE_NAME,
+-                    friendly_desc: OFFLINE_BLOCK_LOOPBACK_UDP_RULE_FRIENDLY,
++                    internal_name: &names.loopback_udp,
++                    friendly_desc: &names.loopback_udp_friendly,
+                     direction: NET_FW_RULE_DIR_OUT,
+                     protocol: NET_FW_IP_PROTOCOL_UDP.0,
+                     local_user_spec: &local_user_spec,
+@@ -143,8 +193,8 @@ pub fn ensure_offline_proxy_allowlist(
+             ensure_block_rule(
+                 &rules,
+                 &BlockRuleSpec {
+-                    internal_name: OFFLINE_BLOCK_LOOPBACK_TCP_RULE_NAME,
+-                    friendly_desc: OFFLINE_BLOCK_LOOPBACK_TCP_RULE_FRIENDLY,
++                    internal_name: &names.loopback_tcp,
++                    friendly_desc: &names.loopback_tcp_friendly,
+                     direction: NET_FW_RULE_DIR_OUT,
+                     protocol: NET_FW_IP_PROTOCOL_TCP.0,
+                     local_user_spec: &local_user_spec,
+@@ -157,14 +207,14 @@ pub fn ensure_offline_proxy_allowlist(
+ 
+             // Remove the legacy overlapping allow rule only after the explicit block rules are in
+             // place so transitions back to proxy-only mode do not fail open.
+-            remove_rule_if_present(&rules, OFFLINE_PROXY_ALLOW_RULE_NAME, log)?;
++            remove_rule_if_present(&rules, &names.proxy_allow, log)?;
+ 
+             if let Some(blocked_remote_ports) = blocked_loopback_tcp_remote_ports(proxy_ports) {
+                 ensure_block_rule(
+                     &rules,
+                     &BlockRuleSpec {
+-                        internal_name: OFFLINE_BLOCK_LOOPBACK_TCP_RULE_NAME,
+-                        friendly_desc: OFFLINE_BLOCK_LOOPBACK_TCP_RULE_FRIENDLY,
++                        internal_name: &names.loopback_tcp,
++                        friendly_desc: &names.loopback_tcp_friendly,
+                         direction: NET_FW_RULE_DIR_OUT,
+                         protocol: NET_FW_IP_PROTOCOL_TCP.0,
+                         local_user_spec: &local_user_spec,
+@@ -180,7 +230,12 @@ pub fn ensure_offline_proxy_allowlist(
+     }
+ }
+ 
+-pub fn ensure_offline_network_blocks(offline_sid: &str, log: &mut dyn Write) -> Result<()> {
++pub fn ensure_offline_network_blocks(
++    offline_username: &str,
++    offline_sid: &str,
++    log: &mut dyn Write,
++) -> Result<()> {
++    let names = RuleNames::for_account(offline_username);
+     let local_user_spec = format!("O:LSD:(A;;CC;;;{offline_sid})");
+ 
+     let _apartment = FirewallComApartment::initialize()?;
+@@ -206,8 +261,8 @@ pub fn ensure_offline_network_blocks(offline_sid: &str, log: &mut dyn Write) ->
+             ensure_block_rule(
+                 &rules,
+                 &BlockRuleSpec {
+-                    internal_name: OFFLINE_BLOCK_RULE_NAME,
+-                    friendly_desc: OFFLINE_BLOCK_RULE_FRIENDLY,
++                    internal_name: &names.block,
++                    friendly_desc: &names.block_friendly,
+                     direction: NET_FW_RULE_DIR_OUT,
+                     protocol: NET_FW_IP_PROTOCOL_ANY.0,
+                     local_user_spec: &local_user_spec,
+@@ -220,8 +275,8 @@ pub fn ensure_offline_network_blocks(offline_sid: &str, log: &mut dyn Write) ->
+             ensure_block_rule(
+                 &rules,
+                 &BlockRuleSpec {
+-                    internal_name: OFFLINE_BLOCK_INBOUND_RULE_NAME,
+-                    friendly_desc: OFFLINE_BLOCK_INBOUND_RULE_FRIENDLY,
++                    internal_name: &names.block_inbound,
++                    friendly_desc: &names.block_inbound_friendly,
+                     direction: NET_FW_RULE_DIR_IN,
+                     protocol: NET_FW_IP_PROTOCOL_ANY.0,
+                     local_user_spec: &local_user_spec,
+@@ -236,6 +291,23 @@ pub fn ensure_offline_network_blocks(offline_sid: &str, log: &mut dyn Write) ->
+     }
+ }
+ 
++/// Catalyse: removes every firewall rule owned by one managed sandbox account.
++pub fn remove_offline_network_rules(offline_username: &str, log: &mut dyn Write) -> Result<()> {
++    let names = RuleNames::for_account(offline_username);
++    let _apartment = FirewallComApartment::initialize()?;
++    unsafe {
++        let policy: INetFwPolicy2 = CoCreateInstance(&NetFwPolicy2, None, CLSCTX_INPROC_SERVER)
++            .map_err(|err| anyhow::anyhow!("CoCreateInstance NetFwPolicy2 failed: {err:?}"))?;
++        let rules = policy
++            .Rules()
++            .map_err(|err| anyhow::anyhow!("INetFwPolicy2::Rules failed: {err:?}"))?;
++        for name in names.all() {
++            remove_rule_if_present(&rules, name, log)?;
++        }
++    }
++    Ok(())
++}
++
+ fn remove_rule_if_present(
+     rules: &INetFwRules,
+     internal_name: &str,
+@@ -509,6 +581,28 @@ mod tests {
+ 
+     use super::*;
+ 
++    #[test]
++    fn upstream_account_keeps_upstream_rule_names() {
++        let names = RuleNames::for_account(crate::setup::OFFLINE_USERNAME);
++        assert_eq!(names.block, OFFLINE_BLOCK_RULE_NAME);
++        assert_eq!(names.proxy_allow, OFFLINE_PROXY_ALLOW_RULE_NAME);
++        assert_eq!(names.block_friendly, OFFLINE_BLOCK_RULE_FRIENDLY);
++    }
++
++    #[test]
++    fn managed_accounts_get_distinct_rule_names() {
++        let first = RuleNames::for_account("CatalyseSbx1");
++        let second = RuleNames::for_account("CatalyseSbx2");
++        assert_eq!(first.block, "codex_sandbox_offline_block_outbound_catalysesbx1");
++        for (a, b) in first.all().iter().zip(second.all().iter()) {
++            assert_ne!(a, b);
++        }
++        let upstream = RuleNames::for_account(crate::setup::OFFLINE_USERNAME);
++        for name in first.all() {
++            assert!(!upstream.all().contains(&name));
++        }
++    }
++
+     #[test]
+     fn configured_remote_address_literals_are_accepted_by_firewall_com() {
+         let hr = unsafe { CoInitializeEx(None, COINIT_APARTMENTTHREADED) };
+diff --git a/codex-rs/windows-sandbox-rs/src/setup_provisioning/managed_removal.rs b/codex-rs/windows-sandbox-rs/src/setup_provisioning/managed_removal.rs
+new file mode 100644
+index 0000000..b05a962
+--- /dev/null
++++ b/codex-rs/windows-sandbox-rs/src/setup_provisioning/managed_removal.rs
+@@ -0,0 +1,86 @@
++//! Catalyse: removes the sandbox of one managed service (see `principals`): its
++//! account, the account's profile, its group, its firewall rules and its WFP filters.
++//! Other services' accounts, rules and filters, and the shared WFP provider and
++//! sublayer, are left untouched. Must run elevated. Idempotent.
++
++use std::io::Write;
++use std::ptr::null;
++
++use anyhow::Result;
++use anyhow::bail;
++use windows_sys::Win32::Foundation::ERROR_FILE_NOT_FOUND;
++use windows_sys::Win32::Foundation::ERROR_SUCCESS;
++use windows_sys::Win32::NetworkManagement::NetManagement as network;
++use windows_sys::Win32::System::Registry as registry;
++use windows_sys::Win32::UI::Shell::DeleteProfileW;
++
++use crate::principals::SandboxPrincipals;
++use crate::winutil::resolve_sid;
++use crate::winutil::string_from_sid_bytes;
++use crate::winutil::to_wide;
++
++pub fn remove_managed_sandbox(principals: &SandboxPrincipals, log: &mut dyn Write) -> Result<()> {
++    if !principals.managed {
++        bail!("only a managed sandbox (per-service account and group) can be removed this way");
++    }
++    let account = principals.offline_username.as_str();
++    // The network blocks stay until the account is disabled, none of its processes is left
++    // and no logon session of it remains; otherwise a running command would gain network
++    // access when the rules go. Fails closed, removing nothing, if any of that fails.
++    let _setup_lock = crate::setup_mutex::acquire_sandbox_setup_lock(/*timeout_ms*/ 5_000)?;
++    crate::uninstall_windows::stop_managed_account(account)?;
++    writeln!(log, "disabled {account} and stopped its processes")?;
++    super::firewall::remove_offline_network_rules(account, log)?;
++    writeln!(log, "removed firewall rules of {account}")?;
++    crate::wfp::remove_wfp_filters_for_account(account)?;
++    writeln!(log, "removed WFP filters of {account}")?;
++    if let Ok(sid) = resolve_sid(account) {
++        delete_profile(account, &string_from_sid_bytes(&sid).map_err(anyhow::Error::msg)?)?;
++        writeln!(log, "removed profile of {account}")?;
++    }
++    let account_wide = to_wide(account);
++    match unsafe { network::NetUserDel(null(), account_wide.as_ptr()) } {
++        network::NERR_Success | network::NERR_UserNotFound => {}
++        status => bail!("remove local sandbox account {account}: {status}"),
++    }
++    writeln!(log, "removed account {account}")?;
++    let group_wide = to_wide(&principals.users_group);
++    match unsafe { network::NetLocalGroupDel(null(), group_wide.as_ptr()) } {
++        network::NERR_Success | network::NERR_GroupNotFound => {}
++        // ERROR_NO_SUCH_ALIAS: a local group that does not exist.
++        1376 => {}
++        status => bail!("remove local sandbox group {}: {status}", principals.users_group),
++    }
++    writeln!(log, "removed group {}", principals.users_group)?;
++    Ok(())
++}
++
++fn delete_profile(account: &str, sid: &str) -> Result<()> {
++    let profile_key = to_wide(format!(
++        r"SOFTWARE\Microsoft\Windows NT\CurrentVersion\ProfileList\{sid}"
++    ));
++    let mut key = 0;
++    let status = unsafe {
++        registry::RegOpenKeyExW(
++            registry::HKEY_LOCAL_MACHINE,
++            profile_key.as_ptr(),
++            /*uloptions*/ 0,
++            registry::KEY_READ | registry::KEY_WOW64_64KEY,
++            &mut key,
++        )
++    };
++    match status {
++        ERROR_SUCCESS => {
++            unsafe { registry::RegCloseKey(key) };
++            if unsafe { DeleteProfileW(to_wide(sid).as_ptr(), null(), null()) } == 0 {
++                bail!(
++                    "remove sandbox profile for {account}: {}",
++                    std::io::Error::last_os_error()
++                );
++            }
++            Ok(())
++        }
++        ERROR_FILE_NOT_FOUND => Ok(()),
++        status => bail!("open sandbox profile for {account}: {status}"),
++    }
++}
+diff --git a/codex-rs/windows-sandbox-rs/src/setup_provisioning/sandbox_users.rs b/codex-rs/windows-sandbox-rs/src/setup_provisioning/sandbox_users.rs
+index b36879b..71805cf 100644
+--- a/codex-rs/windows-sandbox-rs/src/setup_provisioning/sandbox_users.rs
++++ b/codex-rs/windows-sandbox-rs/src/setup_provisioning/sandbox_users.rs
+@@ -38,12 +38,11 @@ use windows_sys::Win32::Storage::FileSystem::CREATE_NEW;
+ use windows_sys::Win32::Storage::FileSystem::CreateFileW;
+ use windows_sys::Win32::Storage::FileSystem::FILE_ATTRIBUTE_NORMAL;
+ 
+-use crate::SANDBOX_USERS_GROUP;
+ use crate::SETUP_VERSION;
+ use crate::SetupErrorCode;
+ use crate::SetupFailure;
+ use crate::dpapi_protect;
+-use crate::ensure_sandbox_users_group;
++use crate::ensure_named_sandbox_users_group;
+ use crate::resolve_sid;
+ use crate::sandbox_dir;
+ use crate::sandbox_secrets_dir;
+@@ -59,20 +58,21 @@ mod tests;
+ 
+ const SID_USERS: &str = "S-1-5-32-545";
+ 
+-pub fn resolve_sandbox_users_group_sid() -> Result<Vec<u8>> {
+-    resolve_sid(SANDBOX_USERS_GROUP)
++pub fn resolve_sandbox_users_group_sid(group: &str) -> Result<Vec<u8>> {
++    resolve_sid(group)
+ }
+ 
+ pub(super) fn provision_sandbox_users(
+     codex_home: &Path,
+     offline_username: &str,
+     online_username: &str,
++    users_group: &str,
+     new_user_flags: u32,
+     log: &mut dyn Write,
+     mode: SetupMode,
+ ) -> Result<()> {
+-    if let Err(err) = ensure_sandbox_users_group() {
+-        let message = format!("failed to create local group {SANDBOX_USERS_GROUP}: {err}");
++    if let Err(err) = ensure_named_sandbox_users_group(users_group) {
++        let message = format!("failed to create local group {users_group}: {err}");
+         super::log_line(log, &message)?;
+         return Err(anyhow::Error::new(SetupFailure::new(
+             SetupErrorCode::HelperUsersGroupCreateFailed,
+@@ -84,15 +84,21 @@ pub(super) fn provision_sandbox_users(
+         &format!("ensuring sandbox users offline={offline_username} online={online_username}"),
+     )?;
+     let offline_password = random_password();
+-    let online_password = random_password();
+-    ensure_sandbox_user(offline_username, &offline_password, new_user_flags, log)?;
+-    ensure_sandbox_user(online_username, &online_password, new_user_flags, log)?;
++    ensure_sandbox_user(offline_username, &offline_password, users_group, new_user_flags, log)?;
++    // A managed (Catalyse) setup has no unrestricted-network account: network access
++    // exists only through the managed proxy, which runs as the offline account.
++    let online = if online_username.is_empty() {
++        None
++    } else {
++        let online_password = random_password();
++        ensure_sandbox_user(online_username, &online_password, users_group, new_user_flags, log)?;
++        Some((online_username, online_password))
++    };
+     write_secrets(
+         codex_home,
+         offline_username,
+         &offline_password,
+-        online_username,
+-        &online_password,
++        online.as_ref().map(|(user, password)| (*user, password.as_str())),
+         mode,
+     )?;
+     Ok(())
+@@ -101,11 +107,12 @@ pub(super) fn provision_sandbox_users(
+ pub fn ensure_sandbox_user(
+     username: &str,
+     password: &str,
++    users_group: &str,
+     new_user_flags: u32,
+     log: &mut dyn Write,
+ ) -> Result<()> {
+     ensure_local_user(username, password, new_user_flags, log)?;
+-    ensure_local_group_member(SANDBOX_USERS_GROUP, username)?;
++    ensure_local_group_member(users_group, username)?;
+     Ok(())
+ }
+ 
+@@ -296,7 +303,8 @@ struct SandboxUserRecord {
+ struct SandboxUsersFile {
+     version: u32,
+     offline: SandboxUserRecord,
+-    online: SandboxUserRecord,
++    #[serde(skip_serializing_if = "Option::is_none")]
++    online: Option<SandboxUserRecord>,
+ }
+ 
+ #[derive(Serialize)]
+@@ -315,8 +323,7 @@ fn write_secrets(
+     codex_home: &Path,
+     offline_user: &str,
+     offline_pwd: &str,
+-    online_user: &str,
+-    online_pwd: &str,
++    online: Option<(&str, &str)>,
+     mode: SetupMode,
+ ) -> Result<()> {
+     let secrets_dir = sandbox_secrets_dir(codex_home);
+@@ -335,22 +342,28 @@ fn write_secrets(
+             format!("dpapi protect failed for offline user: {err}"),
+         ))
+     })?;
+-    let online_blob = dpapi_protect(online_pwd.as_bytes()).map_err(|err| {
+-        anyhow::Error::new(SetupFailure::new(
+-            SetupErrorCode::HelperDpapiProtectFailed,
+-            format!("dpapi protect failed for online user: {err}"),
+-        ))
+-    })?;
++    let online = online
++        .map(|(online_user, online_pwd)| {
++            dpapi_protect(online_pwd.as_bytes())
++                .map(|blob| SandboxUserRecord {
++                    username: online_user.to_string(),
++                    password: BASE64.encode(blob),
++                })
++                .map_err(|err| {
++                    anyhow::Error::new(SetupFailure::new(
++                        SetupErrorCode::HelperDpapiProtectFailed,
++                        format!("dpapi protect failed for online user: {err}"),
++                    ))
++                })
++        })
++        .transpose()?;
+     let users = SandboxUsersFile {
+         version: SETUP_VERSION,
+         offline: SandboxUserRecord {
+             username: offline_user.to_string(),
+             password: BASE64.encode(offline_blob),
+         },
+-        online: SandboxUserRecord {
+-            username: online_user.to_string(),
+-            password: BASE64.encode(online_blob),
+-        },
++        online,
+     };
+     let users_path = secrets_dir.join("sandbox_users.json");
+     let users_json = serde_json::to_vec_pretty(&users).map_err(|err| {
+diff --git a/codex-rs/windows-sandbox-rs/src/setup_provisioning/service.rs b/codex-rs/windows-sandbox-rs/src/setup_provisioning/service.rs
+index 013c1a4..086fa98 100644
+--- a/codex-rs/windows-sandbox-rs/src/setup_provisioning/service.rs
++++ b/codex-rs/windows-sandbox-rs/src/setup_provisioning/service.rs
+@@ -24,6 +24,7 @@ pub fn provision_sandbox_in_process(
+         version: SETUP_VERSION,
+         offline_username: crate::setup::OFFLINE_USERNAME.to_string(),
+         online_username: crate::setup::ONLINE_USERNAME.to_string(),
++        users_group: String::new(),
+         codex_home: codex_home.to_path_buf(),
+         command_cwd: codex_home.to_path_buf(),
+         read_roots: Vec::new(),
+diff --git a/codex-rs/windows-sandbox-rs/src/uninstall_windows.rs b/codex-rs/windows-sandbox-rs/src/uninstall_windows.rs
+index e08b623..f754abf 100644
+--- a/codex-rs/windows-sandbox-rs/src/uninstall_windows.rs
++++ b/codex-rs/windows-sandbox-rs/src/uninstall_windows.rs
+@@ -55,6 +55,25 @@ pub fn prepare_packaged_windows_sandbox_cleanup() -> Result<PreparedWindowsSandb
+ /// These must be fresh, private logins used only by that SYSTEM cleanup process, never
+ /// runner tokens or logins shared with sandbox commands. Ordinary processes are still stopped.
+ /// The returned guard pins their identities until native cleanup finishes.
++/// Catalyse: disables one managed account, ends every process running as it and waits until
++/// no logon session of it remains. Network protections may be removed only after this
++/// succeeds; on failure the account's original flags are restored and nothing is removed.
++pub(crate) fn stop_managed_account(account: &str) -> Result<()> {
++    let mut users = principals::DisabledSandboxUsers::default();
++    let retained = retained_logons::RetainedLogons::default();
++    if let Err(error) = users
++        .disable_named(&[account])
++        .and_then(|()| processes::stop(&users, &retained))
++    {
++        let mut errors = vec![format!("{error:#}")];
++        if let Err(error) = users.restore() {
++            errors.push(format!("{error:#}"));
++        }
++        return Err(anyhow!(errors.join("; ")));
++    }
++    Ok(())
++}
++
+ pub fn prepare_packaged_windows_sandbox_cleanup_with_retained_tokens(
+     tokens: &[BorrowedHandle<'_>],
+ ) -> Result<PreparedWindowsSandboxCleanup> {
+diff --git a/codex-rs/windows-sandbox-rs/src/uninstall_windows/principals.rs b/codex-rs/windows-sandbox-rs/src/uninstall_windows/principals.rs
+index ef79a21..2386a1c 100644
+--- a/codex-rs/windows-sandbox-rs/src/uninstall_windows/principals.rs
++++ b/codex-rs/windows-sandbox-rs/src/uninstall_windows/principals.rs
+@@ -28,21 +28,26 @@ pub(super) struct DisabledSandboxUsers {
+ }
+ 
+ struct SandboxUser {
+-    name: &'static str,
++    name: String,
+     original_flags: u32,
+     sid: Vec<u8>,
+ }
+ 
+ impl DisabledSandboxUsers {
+     pub(super) fn disable(&mut self) -> Result<()> {
+-        for name in [OFFLINE_USERNAME, ONLINE_USERNAME] {
++        self.disable_named(&[OFFLINE_USERNAME, ONLINE_USERNAME])
++    }
++
++    /// Catalyse: disables the named accounts (a managed service's own account).
++    pub(super) fn disable_named(&mut self, names: &[&str]) -> Result<()> {
++        for &name in names {
+             let Some(original_flags) = local_user_flags(name)? else {
+                 continue;
+             };
+             let sid = resolve_sid(name)?;
+ 
+             self.users.push(SandboxUser {
+-                name,
++                name: name.to_string(),
+                 original_flags,
+                 sid,
+             });
+@@ -73,7 +78,7 @@ impl DisabledSandboxUsers {
+     pub(super) fn restore(&self) -> Result<()> {
+         let mut errors = Vec::new();
+         for user in &self.users {
+-            if let Err(error) = set_local_user_flags(user.name, user.original_flags)
++            if let Err(error) = set_local_user_flags(&user.name, user.original_flags)
+                 && error
+                     .downcast_ref::<std::io::Error>()
+                     .and_then(std::io::Error::raw_os_error)
+@@ -159,7 +164,7 @@ impl DisabledSandboxUsers {
+     pub(super) fn for_token_test(sid: Vec<u8>) -> Self {
+         Self {
+             users: vec![SandboxUser {
+-                name: OFFLINE_USERNAME,
++                name: OFFLINE_USERNAME.to_string(),
+                 original_flags: network::UF_ACCOUNTDISABLE,
+                 sid,
+             }],
+diff --git a/codex-rs/windows-sandbox-rs/src/uninstall_windows/principals_tests.rs b/codex-rs/windows-sandbox-rs/src/uninstall_windows/principals_tests.rs
+index 4e8380d..62c77c7 100644
+--- a/codex-rs/windows-sandbox-rs/src/uninstall_windows/principals_tests.rs
++++ b/codex-rs/windows-sandbox-rs/src/uninstall_windows/principals_tests.rs
+@@ -81,7 +81,7 @@ impl Drop for ProfileFixture {
+     fn drop(&mut self) {
+         let _ = self.stop();
+         let result = if self.user.sid.is_empty() {
+-            super::remove_sandbox_principal(self.user.name)
++            super::remove_sandbox_principal(&self.user.name)
+         } else {
+             self.user.remove()
+         };
+@@ -127,7 +127,7 @@ fn profile_cleanup_preserves_account_until_profile_can_be_deleted() -> Result<()
+     );
+     let mut fixture = ProfileFixture {
+         user: SandboxUser {
+-            name,
++            name: name.to_string(),
+             original_flags: user_info.usri1_flags,
+             sid: Vec::new(),
+         },
+diff --git a/codex-rs/windows-sandbox-rs/src/wfp.rs b/codex-rs/windows-sandbox-rs/src/wfp.rs
+index d992bcd..4fcb19a 100644
+--- a/codex-rs/windows-sandbox-rs/src/wfp.rs
++++ b/codex-rs/windows-sandbox-rs/src/wfp.rs
+@@ -15,19 +15,27 @@ use windows_sys::Win32::Foundation::HANDLE;
+ use windows_sys::Win32::Foundation::HLOCAL;
+ use windows_sys::Win32::Foundation::LocalFree;
+ use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWP_ACTION_BLOCK;
++use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWP_ACTION_PERMIT;
++use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWP_ACTION_TYPE;
+ use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWP_ACTRL_MATCH_FILTER;
+ use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWP_BYTE_BLOB;
+ use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWP_CONDITION_VALUE0;
++use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWP_CONDITION_FLAG_IS_LOOPBACK;
+ use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWP_CONDITION_VALUE0_0;
+ use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWP_EMPTY;
+ use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWP_MATCH_EQUAL;
++use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWP_MATCH_FLAGS_ALL_SET;
+ use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWP_SECURITY_DESCRIPTOR_TYPE;
+ use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWP_UINT8;
+ use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWP_UINT16;
++use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWP_UINT32;
+ use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWP_VALUE0;
++use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWP_VALUE0_0;
+ use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWPM_ACTION0;
+ use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWPM_ACTION0_0;
+ use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWPM_CONDITION_ALE_USER_ID;
++use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWPM_CONDITION_FLAGS;
++use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWPM_CONDITION_IP_REMOTE_ADDRESS;
+ use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWPM_CONDITION_IP_PROTOCOL;
+ use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWPM_CONDITION_IP_REMOTE_PORT;
+ use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWPM_DISPLAY_DATA0;
+@@ -63,6 +71,11 @@ use windows_sys::core::GUID;
+ use filter_specs::ConditionSpec;
+ use filter_specs::FILTER_SPECS;
+ use filter_specs::FilterSpec;
++use filter_specs::LOOPBACK_BLOCK_SPECS;
++use filter_specs::LOOPBACK_PROXY_PERMIT_KEY_BASE;
++use filter_specs::LOOPBACK_PROXY_PERMIT_NAME;
++use filter_specs::MAX_LOOPBACK_PROXY_PORTS;
++use windows_sys::Win32::NetworkManagement::WindowsFilteringPlatform::FWPM_LAYER_ALE_AUTH_CONNECT_V4;
+ 
+ const SESSION_NAME: &str = "Codex Windows Sandbox WFP";
+ const PROVIDER_NAME: &str = "Codex Windows Sandbox WFP";
+@@ -78,10 +91,20 @@ const SUBLAYER_KEY: GUID = GUID::from_u128(0xe65054fd_4d32_4c7c_95ef_621f0cf6431
+ 
+ /// Installs the persistent Codex WFP filters for `account`.
+ ///
++/// `loopback_proxy_ports` is `Some` when local binding is not allowed: the account is then
++/// also blocked from every address of this host except TCP to 127.0.0.1 on these managed
++/// proxy ports. `None` removes those loopback filters.
++///
+ /// This is intended to run from the already-elevated setup helper. Callers
+ /// may continue ordinary setup after an error, but must restore these filters
+ /// before re-enabling accounts left disabled by interrupted cleanup.
+-pub fn install_wfp_filters_for_account(account: &str) -> Result<usize> {
++pub fn install_wfp_filters_for_account(
++    account: &str,
++    loopback_proxy_ports: Option<&[u16]>,
++) -> Result<usize> {
++    if let Some(ports) = loopback_proxy_ports {
++        validate_loopback_proxy_ports(ports)?;
++    }
+     let engine = Engine::open(INFINITE)?;
+     let mut transaction = engine.begin_transaction()?;
+     ensure_provider(engine.handle)?;
+@@ -90,15 +113,126 @@ pub fn install_wfp_filters_for_account(account: &str) -> Result<usize> {
+     let user_condition = UserMatchCondition::for_account(account)?;
+     let mut installed_filter_count = 0;
+     for spec in FILTER_SPECS {
+-        delete_filter_if_present(engine.handle, &spec.key)?;
+-        add_filter(engine.handle, spec, &user_condition)?;
++        let (key, name) = account_filter_identity(spec.key, spec.name, account);
++        delete_filter_if_present(engine.handle, &key)?;
++        add_filter(engine.handle, &FilterRequest::block(spec, key, &name), &user_condition)?;
+         installed_filter_count += 1;
+     }
++    delete_loopback_filters(engine.handle, account)?;
++    if let Some(ports) = loopback_proxy_ports {
++        for spec in LOOPBACK_BLOCK_SPECS {
++            let (key, name) = account_filter_identity(spec.key, spec.name, account);
++            let mut request = FilterRequest::block(spec, key, &name);
++            request.weight = Some(LOOPBACK_BLOCK_WEIGHT);
++            add_filter(engine.handle, &request, &user_condition)?;
++            installed_filter_count += 1;
++        }
++        for (slot, port) in ports.iter().enumerate() {
++            let (key, name) = loopback_proxy_permit_identity(slot, account);
++            let conditions = [
++                ConditionSpec::User,
++                ConditionSpec::Loopback,
++                ConditionSpec::Protocol(IPPROTO_TCP),
++                ConditionSpec::RemoteAddressV4(u32::from(std::net::Ipv4Addr::LOCALHOST)),
++                ConditionSpec::RemotePort(*port),
++            ];
++            let request = FilterRequest {
++                key,
++                name: &name,
++                description: "Permit sandbox-account TCP to its managed proxy on 127.0.0.1",
++                layer_key: FWPM_LAYER_ALE_AUTH_CONNECT_V4,
++                conditions: &conditions,
++                action: FWP_ACTION_PERMIT,
++                weight: Some(LOOPBACK_PROXY_PERMIT_WEIGHT),
++            };
++            add_filter(engine.handle, &request, &user_condition)?;
++            installed_filter_count += 1;
++        }
++    }
+ 
+     transaction.commit()?;
+     Ok(installed_filter_count)
+ }
+ 
++// Within this sublayer the highest-weight matching filter decides, so the proxy permit
++// must outweigh the loopback block. Both outweigh the automatically weighted filters
++// above, which only ever block.
++const LOOPBACK_BLOCK_WEIGHT: u8 = 1;
++const LOOPBACK_PROXY_PERMIT_WEIGHT: u8 = 15;
++const IPPROTO_TCP: u8 = 6;
++// A permit on one of these ports would outweigh the matching block filter above.
++const PORTS_BLOCKED_BY_FILTER_SPECS: [u16; 4] = [53, 853, 445, 139];
++
++fn validate_loopback_proxy_ports(ports: &[u16]) -> Result<()> {
++    if ports.len() > MAX_LOOPBACK_PROXY_PORTS {
++        anyhow::bail!("at most {MAX_LOOPBACK_PROXY_PORTS} managed proxy ports are supported");
++    }
++    if let Some(port) = ports
++        .iter()
++        .find(|port| **port == 0 || PORTS_BLOCKED_BY_FILTER_SPECS.contains(port))
++    {
++        anyhow::bail!("managed proxy port {port} cannot be exempted from the loopback block");
++    }
++    Ok(())
++}
++
++fn delete_loopback_filters(engine: HANDLE, account: &str) -> Result<()> {
++    for spec in LOOPBACK_BLOCK_SPECS {
++        let (key, _) = account_filter_identity(spec.key, spec.name, account);
++        delete_filter_if_present(engine, &key)?;
++    }
++    for slot in 0..MAX_LOOPBACK_PROXY_PORTS {
++        let (key, _) = loopback_proxy_permit_identity(slot, account);
++        delete_filter_if_present(engine, &key)?;
++    }
++    Ok(())
++}
++
++fn loopback_proxy_permit_identity(slot: usize, account: &str) -> (GUID, String) {
++    let key = GUID::from_u128(LOOPBACK_PROXY_PERMIT_KEY_BASE + slot as u128);
++    let (key, name) = account_filter_identity(key, LOOPBACK_PROXY_PERMIT_NAME, account);
++    (key, format!("{name}_{slot}"))
++}
++
++/// Catalyse: removes the filters of one managed sandbox account and nothing else; the
++/// shared provider and sublayer stay for the other accounts.
++pub fn remove_wfp_filters_for_account(account: &str) -> Result<()> {
++    let engine = Engine::open(/*transaction_wait_timeout_ms*/ 5_000)?;
++    let mut transaction = engine.begin_transaction()?;
++    for spec in FILTER_SPECS {
++        let (key, _) = account_filter_identity(spec.key, spec.name, account);
++        delete_filter_if_present(engine.handle, &key)?;
++    }
++    delete_loopback_filters(engine.handle, account)?;
++    transaction.commit()
++}
++
++/// Upstream filter keys are fixed, and every filter matches exactly one account, so a
++/// second account installed under the same keys would replace the first account's
++/// filters. Managed accounts get their own keys, derived deterministically from the
++/// upstream key and the account name so setup and removal agree without stored state.
++fn account_filter_identity(spec_key: GUID, spec_name: &str, account: &str) -> (GUID, String) {
++    let suffix = crate::principals::rule_suffix(account);
++    if suffix.is_empty() {
++        return (spec_key, spec_name.to_string());
++    }
++    let upstream = guid_bits(spec_key);
++    // FNV-1a over the lowercase account name, mixed into the upstream key.
++    let mut hash: u128 = 0x6c62272e07bb014262b821756295c58d;
++    for byte in account.to_ascii_lowercase().bytes() {
++        hash ^= u128::from(byte);
++        hash = hash.wrapping_mul(0x0000000001000000000000000000013B);
++    }
++    (GUID::from_u128(upstream ^ hash), format!("{spec_name}{suffix}"))
++}
++
++fn guid_bits(key: GUID) -> u128 {
++    (u128::from(key.data1) << 96)
++        | (u128::from(key.data2) << 80)
++        | (u128::from(key.data3) << 64)
++        | u128::from(u64::from_be_bytes(key.data4))
++}
++
+ pub(crate) fn remove_wfp_filters() -> Result<()> {
+     // Leave time for other cleanup if a WFP policy writer holds the transaction lock.
+     let engine = Engine::open(/*transaction_wait_timeout_ms*/ 1_000)?;
+@@ -106,6 +240,7 @@ pub(crate) fn remove_wfp_filters() -> Result<()> {
+     for spec in FILTER_SPECS {
+         delete_filter_if_present(engine.handle, &spec.key)?;
+     }
++    delete_loopback_filters(engine.handle, crate::setup::OFFLINE_USERNAME)?;
+     for (result, operation, missing) in [
+         (
+             unsafe { FwpmSubLayerDeleteByKey0(engine.handle, &SUBLAYER_KEY) },
+@@ -292,18 +427,51 @@ fn ensure_sublayer(engine: HANDLE) -> Result<()> {
+     ensure_success_or(result, "FwpmSubLayerAdd0", &[FWP_E_ALREADY_EXISTS as u32])
+ }
+ 
+-/// Adds one blocking WFP filter from the static filter spec list.
++/// One filter to add: a static spec, or a filter built at setup time.
++struct FilterRequest<'a> {
++    key: GUID,
++    name: &'a str,
++    description: &'a str,
++    layer_key: GUID,
++    conditions: &'a [ConditionSpec],
++    action: FWP_ACTION_TYPE,
++    /// None lets WFP weight the filter automatically.
++    weight: Option<u8>,
++}
++
++impl<'a> FilterRequest<'a> {
++    fn block(spec: &'a FilterSpec, key: GUID, name: &'a str) -> Self {
++        Self {
++            key,
++            name,
++            description: spec.description,
++            layer_key: spec.layer_key,
++            conditions: spec.conditions,
++            action: FWP_ACTION_BLOCK,
++            weight: None,
++        }
++    }
++}
++
++/// Adds one WFP filter to the Codex sublayer.
+ fn add_filter(
+     engine: HANDLE,
+-    spec: &FilterSpec,
++    request: &FilterRequest<'_>,
+     user_condition: &UserMatchCondition,
+ ) -> Result<()> {
+-    let filter_name = to_wide(OsStr::new(spec.name));
+-    let filter_description = to_wide(OsStr::new(spec.description));
+-    let mut filter_conditions = build_conditions(spec.conditions, user_condition);
++    let filter_name = to_wide(OsStr::new(request.name));
++    let filter_description = to_wide(OsStr::new(request.description));
++    let mut filter_conditions = build_conditions(request.conditions, user_condition);
+     let provider_key = PROVIDER_KEY;
++    let weight = match request.weight {
++        Some(weight) => FWP_VALUE0 {
++            r#type: FWP_UINT8,
++            Anonymous: FWP_VALUE0_0 { uint8: weight },
++        },
++        None => empty_value(),
++    };
+     let filter = FWPM_FILTER0 {
+-        filterKey: spec.key,
++        filterKey: request.key,
+         displayData: FWPM_DISPLAY_DATA0 {
+             name: filter_name.as_ptr() as *mut _,
+             description: filter_description.as_ptr() as *mut _,
+@@ -311,13 +479,13 @@ fn add_filter(
+         flags: FWPM_FILTER_FLAG_PERSISTENT,
+         providerKey: &provider_key as *const _ as *mut _,
+         providerData: empty_blob(),
+-        layerKey: spec.layer_key,
++        layerKey: request.layer_key,
+         subLayerKey: SUBLAYER_KEY,
+-        weight: empty_value(),
++        weight,
+         numFilterConditions: filter_conditions.len() as u32,
+         filterCondition: filter_conditions.as_mut_ptr(),
+         action: FWPM_ACTION0 {
+-            r#type: FWP_ACTION_BLOCK,
++            r#type: request.action,
+             Anonymous: FWPM_ACTION0_0 {
+                 filterType: zero_guid(),
+             },
+@@ -330,7 +498,7 @@ fn add_filter(
+ 
+     let mut filter_id = 0_u64;
+     let result = unsafe { FwpmFilterAdd0(engine, &filter, null_mut(), &mut filter_id) };
+-    ensure_success(result, &format!("FwpmFilterAdd0({})", spec.name))
++    ensure_success(result, &format!("FwpmFilterAdd0({})", request.name))
+ }
+ 
+ /// Converts our compact condition specs into WFP filter conditions.
+@@ -367,6 +535,24 @@ fn build_conditions(
+                     Anonymous: FWP_CONDITION_VALUE0_0 { uint16: *port },
+                 },
+             },
++            ConditionSpec::Loopback => FWPM_FILTER_CONDITION0 {
++                fieldKey: FWPM_CONDITION_FLAGS,
++                matchType: FWP_MATCH_FLAGS_ALL_SET,
++                conditionValue: FWP_CONDITION_VALUE0 {
++                    r#type: FWP_UINT32,
++                    Anonymous: FWP_CONDITION_VALUE0_0 {
++                        uint32: FWP_CONDITION_FLAG_IS_LOOPBACK,
++                    },
++                },
++            },
++            ConditionSpec::RemoteAddressV4(address) => FWPM_FILTER_CONDITION0 {
++                fieldKey: FWPM_CONDITION_IP_REMOTE_ADDRESS,
++                matchType: FWP_MATCH_EQUAL,
++                conditionValue: FWP_CONDITION_VALUE0 {
++                    r#type: FWP_UINT32,
++                    Anonymous: FWP_CONDITION_VALUE0_0 { uint32: *address },
++                },
++            },
+         })
+         .collect()
+ }
+@@ -421,9 +607,44 @@ fn zero_guid() -> GUID {
+ #[cfg(test)]
+ mod tests {
+     use super::FILTER_SPECS;
++    use super::LOOPBACK_BLOCK_SPECS;
++    use super::MAX_LOOPBACK_PROXY_PORTS;
+     use pretty_assertions::assert_eq;
+     use std::collections::BTreeSet;
+ 
++    fn key_bits(key: &windows_sys::core::GUID) -> (u32, u16, u16, [u8; 8]) {
++        (key.data1, key.data2, key.data3, key.data4)
++    }
++
++    #[test]
++    fn upstream_account_keeps_upstream_filter_keys() {
++        for spec in FILTER_SPECS {
++            let (key, name) =
++                super::account_filter_identity(spec.key, spec.name, crate::setup::OFFLINE_USERNAME);
++            assert_eq!(key_bits(&key), key_bits(&spec.key));
++            assert_eq!(name, spec.name);
++        }
++    }
++
++    #[test]
++    fn managed_accounts_get_their_own_stable_filter_keys() {
++        let mut keys = BTreeSet::new();
++        for spec in FILTER_SPECS {
++            keys.insert(key_bits(&spec.key));
++        }
++        for account in ["CatalyseSbx1", "CatalyseSbx2", "CatalyseSbx10"] {
++            for spec in FILTER_SPECS {
++                let (key, name) = super::account_filter_identity(spec.key, spec.name, account);
++                // Deterministic, so removal finds what setup installed.
++                let (again, _) =
++                    super::account_filter_identity(spec.key, spec.name, &account.to_uppercase());
++                assert_eq!(key_bits(&key), key_bits(&again));
++                assert!(keys.insert(key_bits(&key)), "{name} collides");
++                assert!(name.ends_with(&format!("_{}", account.to_ascii_lowercase())));
++            }
++        }
++    }
++
+     #[test]
+     fn filter_keys_are_unique() {
+         let keys = FILTER_SPECS
+@@ -448,4 +669,29 @@ mod tests {
+             .collect::<BTreeSet<_>>();
+         assert_eq!(names.len(), FILTER_SPECS.len());
+     }
++
++    #[test]
++    fn loopback_filter_keys_are_unique_per_account() {
++        let mut keys = BTreeSet::new();
++        for account in [crate::setup::OFFLINE_USERNAME, "CatalyseSbx1", "CatalyseSbx2"] {
++            for spec in FILTER_SPECS.iter().chain(LOOPBACK_BLOCK_SPECS) {
++                let (key, name) = super::account_filter_identity(spec.key, spec.name, account);
++                assert!(keys.insert(key_bits(&key)), "{name} collides");
++            }
++            for slot in 0..MAX_LOOPBACK_PROXY_PORTS {
++                let (key, name) = super::loopback_proxy_permit_identity(slot, account);
++                assert!(keys.insert(key_bits(&key)), "{name} collides");
++            }
++        }
++    }
++
++    #[test]
++    fn loopback_proxy_ports_are_validated() {
++        assert!(super::validate_loopback_proxy_ports(&[43181]).is_ok());
++        assert!(super::validate_loopback_proxy_ports(&[]).is_ok());
++        for bad in [0, 53, 853, 445, 139] {
++            assert!(super::validate_loopback_proxy_ports(&[bad]).is_err(), "{bad}");
++        }
++        assert!(super::validate_loopback_proxy_ports(&[43181; MAX_LOOPBACK_PROXY_PORTS + 1]).is_err());
++    }
+ }
+diff --git a/codex-rs/windows-sandbox-rs/src/wfp/filter_specs.rs b/codex-rs/windows-sandbox-rs/src/wfp/filter_specs.rs
+index d86df4a..32f7428 100644
+--- a/codex-rs/windows-sandbox-rs/src/wfp/filter_specs.rs
++++ b/codex-rs/windows-sandbox-rs/src/wfp/filter_specs.rs
+@@ -11,6 +11,11 @@ pub(super) enum ConditionSpec {
+     User,
+     Protocol(u8),
+     RemotePort(u16),
++    /// Catalyse: traffic to any address of this host (127/8, ::1 and the host's own
++    /// interface addresses), as WFP flags it.
++    Loopback,
++    /// Catalyse: an IPv4 remote address in host byte order.
++    RemoteAddressV4(u32),
+ }
+ 
+ #[derive(Clone, Copy)]
+@@ -122,3 +127,33 @@ pub(super) const FILTER_SPECS: &[FilterSpec] = &[
+         conditions: &[ConditionSpec::User, ConditionSpec::RemotePort(139)],
+     },
+ ];
++
++/// Catalyse: Windows Firewall does not apply its per-user block rules to traffic to this
++/// host's own addresses. Measured on Windows Server 2025: a sandbox account's TCP connects
++/// to 127.0.0.1 and to the host's LAN address matched none of the
++/// codex_sandbox_offline_* block rules, while the same account's connects to an external
++/// address were blocked and this sublayer's port 445 filter blocked 127.0.0.1:445. These
++/// filters close that path in this sublayer; one weighted permit per managed proxy port
++/// keeps the proxy reachable. They are installed only when local binding is not allowed.
++pub(super) const LOOPBACK_BLOCK_SPECS: &[FilterSpec] = &[
++    FilterSpec {
++        key: GUID::from_u128(0x5b0e7d41_2c93_4f6a_9e1d_7a4c3b2f8e10),
++        name: "codex_wfp_loopback_v4",
++        description: "Block sandbox-account traffic to this host's addresses v4",
++        layer_key: FWPM_LAYER_ALE_AUTH_CONNECT_V4,
++        conditions: &[ConditionSpec::User, ConditionSpec::Loopback],
++    },
++    FilterSpec {
++        key: GUID::from_u128(0x1f8c6a2e_93d4_4b7e_a5c2_6e0f4d1b9a37),
++        name: "codex_wfp_loopback_v6",
++        description: "Block sandbox-account traffic to this host's addresses v6",
++        layer_key: FWPM_LAYER_ALE_AUTH_CONNECT_V6,
++        conditions: &[ConditionSpec::User, ConditionSpec::Loopback],
++    },
++];
++
++/// Slot `n` of the proxy permits uses this key plus `n`. The managed proxy listens only on
++/// 127.0.0.1 (see windows_managed_loopback_addr), so the permits are IPv4 only.
++pub(super) const LOOPBACK_PROXY_PERMIT_KEY_BASE: u128 = 0x7c2e4a91_5d3b_4e8f_b1a6_0d9e3f7c5a00;
++pub(super) const LOOPBACK_PROXY_PERMIT_NAME: &str = "codex_wfp_loopback_proxy_v4";
++pub(super) const MAX_LOOPBACK_PROXY_PORTS: usize = 8;
+diff --git a/codex-rs/windows-sandbox-rs/src/wfp_setup.rs b/codex-rs/windows-sandbox-rs/src/wfp_setup.rs
+index 45e8dc2..c831496 100644
+--- a/codex-rs/windows-sandbox-rs/src/wfp_setup.rs
++++ b/codex-rs/windows-sandbox-rs/src/wfp_setup.rs
+@@ -129,6 +129,7 @@ fn emit_wfp_setup_metric_safely<F>(
+ pub fn install_wfp_filters<F>(
+     codex_home: &Path,
+     offline_username: &str,
++    loopback_proxy_ports: Option<&[u16]>,
+     otel: Option<&StatsigMetricsSettings>,
+     mut log: F,
+ ) -> Result<()>
+@@ -136,7 +137,7 @@ where
+     F: FnMut(&str),
+ {
+     let metric = match std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| {
+-        install_wfp_filters_for_account(offline_username)
++        install_wfp_filters_for_account(offline_username, loopback_proxy_ports)
+     })) {
+         Ok(Ok(installed_filter_count)) => {
+             log(&format!(
+diff --git a/codex-rs/windows-sandbox-rs/src/winutil.rs b/codex-rs/windows-sandbox-rs/src/winutil.rs
+index 0899362..737b50c 100644
+--- a/codex-rs/windows-sandbox-rs/src/winutil.rs
++++ b/codex-rs/windows-sandbox-rs/src/winutil.rs
+@@ -221,10 +221,16 @@ pub fn set_local_user_flags(name: &str, flags: u32) -> Result<()> {
+ }
+ 
+ pub fn ensure_sandbox_users_group() -> Result<Vec<u8>> {
++    ensure_named_sandbox_users_group(SANDBOX_USERS_GROUP)
++}
++
++/// Creates (or keeps) the group that receives sandbox filesystem grants. Catalyse
++/// passes a group per managed service instead of the shared upstream group.
++pub fn ensure_named_sandbox_users_group(group: &str) -> Result<Vec<u8>> {
+     const ERROR_ALIAS_EXISTS: u32 = 1379;
+     const NERR_GROUP_EXISTS: u32 = 2223;
+ 
+-    let name = to_wide(SANDBOX_USERS_GROUP);
++    let name = to_wide(group);
+     let comment = to_wide(SANDBOX_USERS_GROUP_COMMENT);
+     let info = LOCALGROUP_INFO_1 {
+         lgrpi1_name: name.as_ptr() as *mut u16,
+@@ -241,11 +247,11 @@ pub fn ensure_sandbox_users_group() -> Result<Vec<u8>> {
+     };
+     if status != NERR_Success && status != ERROR_ALIAS_EXISTS && status != NERR_GROUP_EXISTS {
+         return Err(anyhow::anyhow!(
+-            "NetLocalGroupAdd failed for {SANDBOX_USERS_GROUP} code {status} parm_err={parameter_error}"
++            "NetLocalGroupAdd failed for {group} code {status} parm_err={parameter_error}"
+         ));
+     }
+ 
+-    resolve_sid(SANDBOX_USERS_GROUP)
++    resolve_sid(group)
+ }
+ 
+ pub fn resolve_sid(name: &str) -> Result<Vec<u8>> {
