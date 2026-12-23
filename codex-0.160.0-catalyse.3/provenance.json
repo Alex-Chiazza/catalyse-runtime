@@ -1,0 +1,55 @@
+{
+  "distribution": "Catalyse patched Codex for Windows x64",
+  "distributionVersion": "0.160.0-catalyse.3",
+  "protocolVersion": "0.160.0",
+  "upstream": {
+    "repository": "https://github.com/openai/codex",
+    "tag": "rust-v0.160.0",
+    "commit": "a956835d020762cb2b570053af06f643a11c0ecc",
+    "archiveUrl": "https://github.com/openai/codex/releases/download/rust-v0.160.0/codex-package-x86_64-pc-windows-msvc.tar.gz",
+    "archiveSha256": "7f7fbbc8d6fd4ea2f3b13855ef47ea59663ba7e61fb2e9821df37163b8030891"
+  },
+  "base": {
+    "distributionVersion": "0.160.0-catalyse.2",
+    "archiveUrl": "https://github.com/Alex-Chiazza/catalyse-runtime/releases/download/codex-0.160.0-catalyse.2/codex-0.160.0-catalyse.2-windows-x64.zip",
+    "archiveSha256": "452346a84ece4ce77c2c80c6a8b88a6e80cb87669fb74eb4f9a7c1552475e2e4",
+    "upstreamSetupSha256": "8f91d62aca2aca87b0ebf446848b817720415dd3080905ffc3085c17b70bd57a"
+  },
+  "patch": {
+    "file": "per-worker-sandbox.patch",
+    "sha256": "50a33efb1f1cfff5d4f717aba912b93046e685d27f38a11c3f6cb03b29cc1350",
+    "from": "a956835d020762cb2b570053af06f643a11c0ecc",
+    "includes": "the catalyse.2 service window station fix and lockfile normalization, unchanged"
+  },
+  "build": {
+    "rust": "1.95.0",
+    "target": "x86_64-pc-windows-msvc",
+    "toolchain": "Visual Studio 2022 C++ Build Tools",
+    "profile": "dev, debug symbols disabled (unoptimized)",
+    "command": "cargo build --locked -p codex-cli --bin codex",
+    "path": "bin/codex.exe",
+    "binarySha256": "6d523d43232bc68384ee791b2bda2bf193398bff02987630bd2afae6ff278dfd",
+    "binaryBytes": 346294784
+  },
+  "runner": {
+    "path": "codex-resources/codex-command-runner.exe",
+    "command": "cargo build --locked -p codex-windows-sandbox --bin codex-command-runner",
+    "profile": "dev, debug symbols disabled (unoptimized)",
+    "binarySha256": "b3dae40c145f41a578c490387cdd8a1aa04eb54a04fe26603e0d5a3b39e1ad4d",
+    "binaryBytes": 24233472
+  },
+  "setup": {
+    "path": "codex-resources/codex-windows-sandbox-setup.exe",
+    "command": "cargo build --locked -p codex-windows-sandbox --bin codex-windows-sandbox-setup",
+    "profile": "dev, debug symbols disabled (unoptimized)",
+    "binarySha256": "55866d3420c1123a15fbc41c84ceeb11b67e716c7149a80a95d6497b69c86282",
+    "binaryBytes": 37028352
+  },
+  "validation": {
+    "sandboxLibraryTestsPassed": 268,
+    "sandboxLibraryTestsFailed": 0,
+    "fileHelperEnvironmentTestsPassed": 5,
+    "notRun": "unified_exec::tests::elevated_non_tty_cmd_forwards_env_output_and_exit needs an interactive UAC elevation on the build machine",
+    "serviceAcceptance": "pending"
+  }
+}
